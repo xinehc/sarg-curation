@@ -9,12 +9,8 @@ ABC	efrC	multidrug ABC transporter ATP-binding protein/permease ErfC
 ABC	efrD	multidrug ABC transporter ATP-binding protein/permease ErfD
 ABC	efrE	ABC transporter ATP-binding protein
 ABC	efrF	ABC transporter ATP-binding protein
-ABC	etsA	macrolide efflux RND transporter periplasmic adaptor subunit EtsA
-ABC	etsB	MacB family efflux pump subunit
-ABC	horA	horA
-ABC	horC	YhgE/Pip domain-containing protein
-ABC	lmrA	RecName: Full=Multidrug resistance ABC transporter ATP-binding and permease protein
 ABC	lmrA	multidrug efflux ABC transporter LmrA
+ABC	lmrA	multidrug resistance protein LmrA
 ABC	lmrC	multidrug efflux ABC transporter LmrCD subunit C
 ABC	lmrD	multidrug efflux ABC transporter LmrCD subunit D
 ABC	macA	MacA family efflux pump subunit
@@ -22,8 +18,10 @@ ABC	macA	efflux RND transporter periplasmic adaptor subunit
 ABC	macA	macrolide transporter subunit MacA
 ABC	macB	MacB family efflux pump subunit
 ABC	macB	macrolide ABC transporter ATP-binding protein/permease MacB
+ABC	patA	ABC transporter ATP-binding protein
 ABC	patA	SatA
 ABC	patA	multidrug efflux ABC transporter subunit PatA
+ABC	patB	ABC transporter ATP-binding protein
 ABC	patB	ABC transporter ATP-binding/membrane spanning protein - unknown substrate
 ABC	patB	SatB
 ABC	patB	multidrug efflux ABC transporter subunit PatB
@@ -33,16 +31,13 @@ ABC	smaA	putative HlyD family secretion protein
 ABC	smaB	MacB family efflux pump subunit
 ABC	smdA	SmdA family multidrug ABC transporter permease/ATP-binding protein
 ABC	smdA	multidrug efflux ABC transporter permease/ATP-binding subunit SmdA
+ABC	smdA	multidrug efflux pump SmdA
 ABC	smdB	SmdB family multidrug efflux ABC transporter permease/ATP-binding protein
 ABC	smdB	multidrug efflux ABC transporter permease/ATP-binding subunit SmdB
 ABC	smdB	multidrug efflux pump SmdB
 ABC	smrA	multidrug efflux ABC transporter SmrA
 ABC	vcaM	ABC-type multidrug efflux pump
 ABC	vcaM	multidrug efflux ABC transporter VcaM
-ABC	ybhF	ATP-binding cassette domain-containing protein
-ABC	ybhR	ABC transporter permease
-ABC	ybhS	ABC transporter permease
-ABC	yddA	ABC transporter ATP-binding protein/permease
 MATE	abeM	multidrug efflux MATE transporter AbeM
 MATE	bexA	multidrug efflux MATE transporter BexA
 MATE	cdeA	multidrug efflux MATE transporter CdeA
@@ -69,6 +64,8 @@ MATE	vcmN	MATE family efflux transporter
 MATE	vcrM	sodium-coupled multidrug efflux MATE transporter VcrM
 MATE	yoeA	MATE family efflux transporter
 MFS	aadT	multidrug efflux MFS transporter AadT
+MFS	abaF	fosfomycin efflux MFS transporter AbaF
+MFS	abaQ	multidrug efflux MFS transporter AbaQ
 MFS	amvA	multidrug efflux MFS transporter AmvA
 MFS	bcr	multidrug efflux MFS transporter Bcr
 MFS	bmr1	multidrug efflux MFS transporter Bmr
@@ -78,8 +75,13 @@ MFS	cmbT	MFS transporter
 MFS	cme	multidrug efflux MFS transporter Cme
 MFS	cmeG	MFS transporter
 MFS	cmr	multidrug efflux MFS transporter Cmr
+MFS	cprA	HlyD family secretion protein
+MFS	cprB	MFS transporter
 MFS	craA	chloramphenicol efflux MFS transporter CraA
+MFS	drtA	multidrug effflux MFS transporter
 MFS	efmA	multidrug efflux MFS transporter EfmA
+MFS	efpA	MFS transporter
+MFS	efpA	multidrug efflux MFS transporter EfpA
 MFS	emeA	multidrug efflux MFS transporter EmeA
 MFS	emeA	multidrug efflux pump
 MFS	emrA	HlyD family secretion protein
@@ -94,21 +96,26 @@ MFS	emrD	EmrD
 MFS	emrD	emrD
 MFS	emrD	multidrug efflux MFS transporter EmrD
 MFS	emrD	multidrug efflux MFS transporter EmrD-3
+MFS	emrK	multidrug efflux MFS transporter periplasmic adaptor subunit EmrK
+MFS	emrY	multidrug efflux MFS transporter permease subunit EmrY
 MFS	fsr	MFS transporter
 MFS	fsr	fosmidomycin MFS transporter
 MFS	jefA	multidrug efflux pump JefA
 MFS	kdeA	multidrug efflux MFS transporter KdeA
+MFS	kmrA	efflux MFS transporter KmrA
 MFS	kpnG	multidrug efflux MFS transporter periplasmic adaptor subunit EmrA
 MFS	kpnH	multidrug efflux MFS transporter permease subunit EmrB
 MFS	lde	multidrug efflux MFS transporter Lde
 MFS	lfrA	efflux MFS transporter LfrA
 MFS	lmrP	multidrug efflux MFS transporter LmrP
 MFS	lmrS	multidrug efflux MFS transporter LmrS
-MFS	mdeA	MepA
 MFS	mdeA	multidrug efflux MFS transporter MdeA
+MFS	mdeA	putative MDR permease; possible multidrug efflux pump
 MFS	mdfA	MFS transporter
 MFS	mdfA	MdfA family multidrug efflux MFS transporter
 MFS	mdfA	multidrug efflux MFS transporter MdfA
+MFS	mdrL	multidrug efflux MFS transporter MdrL
+MFS	mdrL	multidrug efflux transporter
 MFS	mdrP	multidrug efflux MFS transporter MdrP
 MFS	mdt	Rv1877 family multidrug efflux MFS transporter
 MFS	mdt(A)	multidrug efflux MFS transporter Mdt(A)
@@ -127,57 +134,67 @@ MFS	norA	multidrug efflux MFS transporter NorA
 MFS	norB	multidrug efflux MFS transporter NorB
 MFS	norC	multidrug efflux MFS transporter NorC
 MFS	pmrA	multidrug efflux MFS transporter PmrA
+MFS	qrtA	MFS transporter
 MFS	sdrM	multidrug efflux MFS transporter SdrM
 MFS	smfY	multidrug efflux MFS transporter SmfY
+MFS	smvA	SmvA family efflux MFS transporter
+MFS	smvA	methyl viologen efflux MFS transporter SmvA
+MFS	stp	integral membrane drug efflux protein stp
 MFS	stp	multidrug resistance protein Stp
 MFS	sxtP	multidrug efflux MFS transporter SxtP
+MFS	sxtP	multidrug efflux MFS transporter YnfM/SxtP(Kp)
 MFS	tap	RecName: Full=Multidrug efflux pump Tap; AltName: Full=Tetracycline-aminoglycoside resistance protein
 MFS	tap	multidrug efflux MFS transporter Tap
-MFS	tep	MFS transporter
+MFS	vceA	VceA
 MFS	vceA	multidrug efflux MFS transporter adaptor subunit VceA
 MFS	vceA	multidrug resistance protein VceA
+MFS	vceB	VceB
 MFS	vceB	multidrug efflux MFS transporter permease subunit VceB
 OMP	abuO	multidrug efflux outer membrane protein AbuO
 OMP	adeC	multidrug efflux RND transporter AdeABC outer membrane channel subunit AdeC
 OMP	adeC	multidrug efflux RND transporter outer membrane channel subunit AdeC
-OMP	adeH	AdeH
 OMP	adeH	multidrug efflux RND transporter outer membrane subunit AdeH
 OMP	adeK	multidrug efflux RND transporter AdeIJK outer membrane channel subunit AdeK
 OMP	adeK	multidrug efflux RND transporter outer membrane channel subunit AdeK
+OMP	adeK	outer membrane protein (AdeC-like)
 OMP	aheC	outer membrane protein
 OMP	ainJ	efflux transporter outer membrane subunit
 OMP	ainM	AdeC/AdeK/OprM family multidrug efflux complex outer membrane factor
 OMP	ainZ	multidrug efflux RND transporter outer membrane subunit OprZ
 OMP	ameC	efflux transporter outer membrane subunit
+OMP	axyN	efflux transporter outer membrane subunit
 OMP	axyV	AxyV
 OMP	bepC	multidrug efflux RND transporter outer membrane subunit BepC
 OMP	cmeC	CmeC
 OMP	cmeC	multidrug efflux transporter outer membrane subunit CmeC
 OMP	cmeD	multidrug efflux RND transporter outer membrane subunit CmeD
+OMP	cprC	TolC family protein
 OMP	eefC	multidrug efflux RND transporter outer membrane subunit EefC
 OMP	emhC	efflux RND transporter outer membrane subunit EmhC
 OMP	emrC	multidrug efflux transporter outer membrane subunit EmrC
-OMP	etsC	macrolide efflux RND transporter outer membrane subunit EtsC
 OMP	ftlC	TolC family protein FtlC
 OMP	hasF	multidrug efflux transporter outer membrane subunit HasF
+OMP	hefA	TolC family protein
 OMP	hefA	efflux RND transporter outer membrane subunit HefA
 OMP	hrdC	outer membrane component of efflux pump
-OMP	macC	TolC family protein
 OMP	macC	efflux transporter outer membrane subunit
+OMP	macC	putative outer membrane efflux protein
 OMP	mdsC	multidrug efflux transporter outer membrane subunit MdsC
 OMP	mdtP	MdtP family multidrug efflux transporter outer membrane subunit
 OMP	mdtP	multidrug efflux transporter outer membrane subunit MdtP
+OMP	mdtQ	PUTATIVE PSEUDOGENE: RecName: Full=Putative multidrug resistance outer membrane protein MdtQ; Flags: Precursor
 OMP	mdtQ	multidrug resistance outer membrane protein MdtQ
 OMP	mtrE	multidrug efflux transporter outer membrane subunit MtrE
 OMP	opmB	efflux transporter outer membrane subunit
 OMP	opmB	multidrug efflux RND transporter outer membrane subunit OpmB
 OMP	opmD	multidrug efflux transporter outer membrane subunit OpmD
 OMP	opmE	multidrug efflux transporter outer membrane subunit OpmE
+OMP	opmH	efflux transporter outer membrane subunit OpmH
 OMP	oprA	RND efflux system, outer membrane lipoprotein, NodT family
 OMP	oprA	efflux transporter outer membrane subunit
+OMP	oprA	multidrug efflux system outer membrane protein
+OMP	oprA	multidrug efflux system putative membrane lipoprotein
 OMP	oprA	multidrug efflux transporter outer membrane subunit OprA
-OMP	oprA	outer membrane efflux protein OprA
-OMP	oprA	putative outer membrane efflux protein OprM
 OMP	oprB	efflux RND transporter outer membrane subunit OprB
 OMP	oprB	efflux transporter outer membrane subunit
 OMP	oprC	efflux transporter outer membrane subunit
@@ -197,29 +214,34 @@ OMP	smeF	multidrug efflux RND transporter outer membrane subunit SmeF
 OMP	smeX	putative outer membrane efflux protein
 OMP	tbtM	multidrug efflux RND transporter outer membrane channel subunit TbtM
 OMP	tbtM	outer membrane protein TbtM
-OMP	tolC	RecName: Full=Uncharacterized protein HI_1462
 OMP	tolC	TolC protein
 OMP	tolC	TolC-like protein
+OMP	tolC	conserved hypothetical protein
 OMP	tolC	outer membrane channel protein TolC
 OMP	tolC	outer membrane protein
 OMP	tolC	outer membrane protein TolC
+OMP	toprJ	efflux transporter outer membrane subunit
 OMP	toprJ	multidrug efflux transporter outer membrane subunit TOprJ
 OMP	toprJ	multidrug efflux transporter outer membrane subunit TOprJ1
 OMP	toprJ	multidrug efflux transporter outer membrane subunit TOprJ2
 OMP	ttgC	AdeC/AdeK/OprM family multidrug efflux complex outer membrane factor
+OMP	ttgC	MepC
+OMP	ttgI	solvent efflux RND transporter outer membrane subunit SrpC
 OMP	vceC	multidrug efflux MFS transporter outer membrane subunit VceC
 OMP	vpoC	efflux RND transporter outer membrane protein VpoC
+OMP	xepC	TolC family protein
 RND	abeD	multidrug efflux RND transporter permease subunit
-RND	acrA	RecName: Full=Uncharacterized protein HI_0894
 RND	acrA	efflux RND transporter adaptor subunit AcrA
 RND	acrA	efflux RND transporter periplasmic adaptor subunit
+RND	acrA	lipoprotein, putative
 RND	acrA	membrane fusion protein AcrA
 RND	acrA	multidrug efflux RND transporter periplasmic adaptor subunit AcrA
 RND	acrB	AcrB
-RND	acrB	RecName: Full=Uncharacterized transporter HI_0895
+RND	acrB	acriflavine resistance protein (acrB)
 RND	acrB	efflux RND transporter permease AcrB
 RND	acrB	efflux RND transporter permease subunit
 RND	acrB	inner membrane RND family protein AcrB
+RND	acrB	multidrug efflux RND transporter permease subunit
 RND	acrB	multidrug efflux RND transporter permease subunit AcrB
 RND	acrD	multidrug efflux RND transporter permease AcrD
 RND	acrD	putative HAE1 family transporter
@@ -243,7 +265,7 @@ RND	aheB	efflux RND transporter permease subunit
 RND	ainA	efflux RND transporter periplasmic adaptor subunit
 RND	ainB	efflux RND transporter permease subunit
 RND	ainC	efflux RND transporter periplasmic adaptor subunit
-RND	ainD	efflux RND transporter permease subunit
+RND	ainD	multidrug efflux RND transporter permease subunit
 RND	ainX	multidrug efflux RND transporter periplasmic adaptor subunit AxyX
 RND	ainY	multidrug efflux RND transporter permease subunit AxyY
 RND	ameA	efflux RND transporter periplasmic adaptor subunit
@@ -254,8 +276,10 @@ RND	amrB	multidrug efflux RND transporter permease subunit
 RND	amrB	transporter, hydrophobe/amphiphile efflux-1 (HAE1) family
 RND	arpA	efflux RND transporter periplasmic adaptor subunit
 RND	arpB	efflux RND transporter permease subunit
+RND	axyE	efflux RND transporter periplasmic adaptor subunit
+RND	axyF	efflux RND transporter permease subunit
 RND	axyS	AxyS
-RND	axyU	efflux RND transporter permease subunit
+RND	axyU	multidrug efflux RND transporter permease subunit
 RND	bepD	multidrug efflux RND transporter periplasmic adaptor subunit BepD
 RND	bepE	multidrug efflux RND transporter permease subunit BepE
 RND	bepF	multidrug efflux RND transporter periplasmic adaptor subunit BepF
@@ -278,7 +302,9 @@ RND	eefB	multidrug efflux RND transporter permease subunit EefB
 RND	emhA	efflux RND transporter periplasmic adaptor subunit EmhA
 RND	emhB	EmhB
 RND	emhB	efflux RND transporter permease subunit EmhB
+RND	hefB	efflux RND transporter periplasmic adaptor subunit
 RND	hefB	efflux RND transporter periplasmic adaptor subunit HefB
+RND	hefC	efflux RND transporter permease subunit
 RND	hefC	efflux RND transporter permease subunit HefC
 RND	kexC	multidrug efflux RND transporter permease AcrD
 RND	kexD	multidrug efflux RND transporter permease subunit KexD
@@ -298,17 +324,18 @@ RND	mdtB	multidrug efflux RND transporter permease subunit MdtB
 RND	mdtC	multidrug efflux RND transporter permease subunit MdtC
 RND	mdtE	multidrug transporter subunit MdtE
 RND	mdtF	multidrug efflux pump RND permease MdtF
-RND	mdtU	multidrug transporter subunit MdtA
+RND	mdtU	MdtA/MuxA family multidrug efflux RND transporter periplasmic adaptor subunit
 RND	mdtV	efflux RND transporter permease subunit
 RND	mdtW	efflux RND transporter permease subunit
 RND	mexA	efflux RND transporter periplasmic adaptor subunit
+RND	mexA	efflux transporter, RND family, MFP subunit
 RND	mexA	multidrug efflux RND transporter periplasmic adaptor subunit MexA
 RND	mexB	efflux RND transporter permease subunit
 RND	mexB	multidrug efflux RND transporter permease subunit MexB
 RND	mexC	MexC family multidrug efflux RND transporter periplasmic adaptor subunit
 RND	mexC	efflux RND transporter periplasmic adaptor subunit
 RND	mexC	multidrug efflux RND transporter periplasmic adaptor subunit MexC
-RND	mexD	efflux RND transporter permease subunit
+RND	mexD	multidrug efflux RND transporter permease subunit
 RND	mexD	multidrug efflux RND transporter permease subunit MexD
 RND	mexE	multidrug efflux RND transporter periplasmic adaptor subunit MexE
 RND	mexF	efflux RND transporter permease subunit
@@ -379,7 +406,7 @@ RND	oqxB	multidrug efflux RND transporter permease subunit OqxB7
 RND	oqxB	multidrug efflux RND transporter permease subunit OqxB8
 RND	oqxB	multidrug efflux RND transporter permease subunit OqxB9
 RND	parX	efflux RND transporter periplasmic adaptor subunit
-RND	parY	efflux RND transporter permease subunit
+RND	parY	multidrug efflux RND transporter permease subunit
 RND	pseB	efflux RND transporter periplasmic adaptor subunit
 RND	pseC	efflux RND transporter permease subunit
 RND	raeA	efflux RND transporter periplasmic adaptor subunit
@@ -394,7 +421,7 @@ RND	sdeX	multidrug efflux pump SdeX
 RND	sdeY	multidrug efflux RND transporter permease subunit SdeY
 RND	sdeY	multidrug efflux pump SdeY
 RND	sme(A)	efflux RND transporter periplasmic adaptor subunit
-RND	sme(B)	efflux RND transporter permease subunit
+RND	sme(B)	multidrug efflux RND transporter permease subunit
 RND	sme(C)	efflux RND transporter periplasmic adaptor subunit
 RND	sme(D)	efflux RND transporter permease subunit
 RND	sme(E)	efflux RND transporter periplasmic adaptor subunit
@@ -425,8 +452,16 @@ RND	tmexD	multidrug efflux RND transporter permease subunit TMexD
 RND	tmexD	multidrug efflux RND transporter permease subunit TMexD1
 RND	tmexD	multidrug efflux RND transporter permease subunit TMexD2
 RND	tmexD	multidrug efflux RND transporter permease subunit TMexD3
+RND	triA	triclosan efflux RND transporter adaptor protein TriA
+RND	triB	triclosan efflux RND transporter adaptor protein TriB
+RND	triC	triclosan efflux RND transporter permease subunit TriC
+RND	ttgA	MepA
+RND	ttgA	periplasmic linker protein
 RND	ttgA	toluene efflux RND transporter periplasmic adaptor subunit TtgA
 RND	ttgB	multidrug efflux RND transporter permease subunit TtgB
+RND	ttgG	solvent efflux RND transporter periplasmic adaptor subunit SrpA
+RND	ttgG	toluene efflux pump periplasmic linker protein TtgG (plasmid)
+RND	ttgH	solvent efflux RND transporter permease subunit SrpB
 RND	vexA	multidrug efflux RND transporter periplasmic adaptor subunit VexA
 RND	vexA	multidrug efflux transporter VexA
 RND	vexB	multidrug efflux RND transporter permease subunit VexB
@@ -449,8 +484,15 @@ RND	vmeJ	multidrug efflux RND transporter periplasmic adaptor subunit VmeJ
 RND	vmeK	multidrug efflux RND transporter permease subunit VmeK
 RND	vmeL	efflux RND transporter periplasmic adaptor subunit
 RND	vmeM	efflux RND transporter permease subunit
+RND	vmeP	efflux RND transporter periplasmic adaptor subunit VmeP
+RND	vmeQ	efflux RND transporter permease subunit VmeQ
+RND	vmeT	multidrug efflux RND transporter periplasmic adaptor subunit VmeT
+RND	vmeU	multidrug efflux RND transporter periplasmic adaptor subunit VmeU
+RND	vmeV	multidrug efflux RND transporter permease subunit VmeV
 RND	vmeY	multidrug efflux RND transporter periplasmic adaptor subunit VmeY
 RND	vmeZ	multidrug efflux RND transporter permease subunit VmeZ
+RND	xepA	efflux RND transporter periplasmic adaptor subunit
+RND	xepB	efflux RND transporter permease subunit
 SMR	abeS	multidrug efflux SMR transporter AbeS
 SMR	emrE	DMT family transporter
 SMR	emrE	EmrE family multidrug efflux SMR transporter
