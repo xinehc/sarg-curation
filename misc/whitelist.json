@@ -1,11 +1,4 @@
 {
-    "16S rRNA (guanine(1405)-N(7))-methyltransferase": {
-        "gene": "",
-        "remark": [
-            "NBR017030 | fmrO | NA"
-        ],
-        "reviewed": "fmrO"
-    },
     "23S rRNA (adenine(2503)-C(8))-methyltransferase Cfr": {
         "gene": "cfr(A)",
         "remark": [
@@ -15,7 +8,7 @@
         "reviewed": "cfr(A)"
     },
     "23S ribosomal RNA methyltransferase Erm": {
-        "gene": "erm*",
+        "gene": "erm(57)",
         "remark": [
             "NF000499.2 | erm | NA"
         ],
@@ -39,16 +32,6 @@
         ],
         "reviewed": "*"
     },
-    "AAA family ATPase": {
-        "gene": "",
-        "remark": [
-            "NF009880.0 | NA | PRK13341",
-            "NF009881.0 | NA | PRK13341",
-            "NF009882.0 | NA | PRK13341",
-            "NF009883.0 | NA | PRK13341"
-        ],
-        "reviewed": "*"
-    },
     "AAC(3)-I family aminoglycoside N-acetyltransferase": {
         "gene": "",
         "remark": [
@@ -64,7 +47,7 @@
         "reviewed": "aac(3)-IV"
     },
     "ABC transporter ATP-binding protein": {
-        "gene": "abcA | anrA | bceA | bcrE | derA | efrE | efrF | nsrF | psdA | rapA | ysaC",
+        "gene": "abcA | anrA | bceA | bcrE | derA | efrE | efrF | patA | patB | psdA | rapA | trexA | trexB | ysaC",
         "remark": [
             "NF007921.0 | NA | PRK10636",
             "NF008358.0 | NA | PRK11147"
@@ -78,13 +61,6 @@
         ],
         "reviewed": "*"
     },
-    "ABC transporter ATP-binding protein VraF": {
-        "gene": "",
-        "remark": [
-            "NBR013184 | vraF | NA"
-        ],
-        "reviewed": "*"
-    },
     "ABC transporter ATP-binding protein YxdL": {
         "gene": "",
         "remark": [
@@ -93,7 +69,7 @@
         "reviewed": "*"
     },
     "ABC transporter permease": {
-        "gene": "anrB | aviABC-2 | bceB | bcrF | expA | rapB | ybhR | ybhS | ysaB",
+        "gene": "anrB | aviABC-2 | bceB | bcrF | rapB | vraG | ysaB",
         "remark": [
             "NF011648.0 | NA | PRK15066",
             "NF038017.1 | NA | NA",
@@ -199,14 +175,6 @@
             "NF033614.1 | NA | NA"
         ],
         "reviewed": "aph(6)-I"
-    },
-    "ATP-binding protein": {
-        "gene": "ole(C)-1",
-        "remark": [
-            "NF005304.0 | NA | PRK06835",
-            "NF009043.0 | NA | PRK12377"
-        ],
-        "reviewed": "*"
     },
     "AacA48 family aminoglycoside 6'-N-acetyltransferase": {
         "gene": "",
@@ -327,13 +295,6 @@
         ],
         "reviewed": "bla*"
     },
-    "CMA family class C beta-lactamase": {
-        "gene": "",
-        "remark": [
-            "NF033700.1 | blaCMA | NA"
-        ],
-        "reviewed": "blaCMA/CSA"
-    },
     "CMY-1/MOX family class C beta-lactamase": {
         "gene": "",
         "remark": [
@@ -355,15 +316,8 @@
         ],
         "reviewed": "bla*"
     },
-    "CSA family class C beta-lactamase": {
-        "gene": "",
-        "remark": [
-            "NF033698.1 | blaCSA | NA"
-        ],
-        "reviewed": "blaCMA/CSA"
-    },
     "CTX-M family extended-spectrum class A beta-lactamase": {
-        "gene": "blaCTX-M",
+        "gene": "",
         "remark": [
             "NF033089.1 | blaCTX-M | NA"
         ],
@@ -482,7 +436,7 @@
         "reviewed": "dltC"
     },
     "DIM/SIM/IMP family subclass B1 metallo-beta-lactamase": {
-        "gene": "",
+        "gene": "blaZHO",
         "remark": [
             "NF012145.1 | blaDIM | NA"
         ],
@@ -600,7 +554,7 @@
         "reviewed": "fosA"
     },
     "FosB/FosD family fosfomycin resistance bacillithiol transferase": {
-        "gene": "fosB",
+        "gene": "fosB | fosSC",
         "remark": [
             "NF000493.1 | fosB | NA"
         ],
@@ -613,12 +567,19 @@
         ],
         "reviewed": "fosB"
     },
+    "FosC2 family fosfomycin resistance glutathione transferase": {
+        "gene": "fosG",
+        "remark": [
+            "NF000074.1 | NA | NA"
+        ],
+        "reviewed": "fosG"
+    },
     "FosG/FosC2-related fosfomycin resistance glutathione transferase": {
-        "gene": "fos*",
+        "gene": "fosG",
         "remark": [
             "NF000124.1 | fos | NA"
         ],
-        "reviewed": "fos*"
+        "reviewed": "fosG"
     },
     "FosM family fosfomycin resistance protein": {
         "gene": "",
@@ -649,7 +610,7 @@
         "reviewed": "fusC"
     },
     "GNAT family N-acetyltransferase": {
-        "gene": "aac(2')* | pac",
+        "gene": "aac(2')* | aac(6')-I",
         "remark": [
             "NF007338.0 | NA | PRK09831",
             "NF007644.0 | NA | PRK10314"
@@ -670,11 +631,10 @@
         ],
         "reviewed": "*"
     },
-    "LPS export ABC transporter ATP-binding protein": {
+    "LipP1 family hormone-sensitive lipase": {
         "gene": "",
         "remark": [
-            "NF008144.0 | lptB | PRK10895",
-            "TIGR04406.1 | lptB | NA"
+            "NF058653.1 | lipP1 | NA"
         ],
         "reviewed": "*"
     },
@@ -700,14 +660,14 @@
         "reviewed": "*"
     },
     "MBL fold metallo-hydrolase": {
-        "gene": "blaVIM",
+        "gene": "",
         "remark": [
             "NF002553.0 | NA | PRK02113"
         ],
         "reviewed": "*"
     },
     "MFS transporter": {
-        "gene": "albF | bcmT | cmbT | cmeG | couR | fsr | mdfA | mfsA | mmrA | pep | ptr | pur8 | tep",
+        "gene": "cmbT | cmeG | couR5 | cprB | efpA | fsr | mdfA | mfsA | pep | ptr | qrtA",
         "remark": [
             "NF002962.0 | NA | PRK03633",
             "NF003477.0 | NA | PRK05122",
@@ -733,7 +693,7 @@
         "reviewed": "bla*"
     },
     "MacB family efflux pump subunit": {
-        "gene": "etsB | macB | smaB",
+        "gene": "macB | smaB",
         "remark": [
             "NF000345.1 | NA | NA"
         ],
@@ -747,7 +707,7 @@
         "reviewed": "mdfA"
     },
     "MdtA/MuxA family multidrug efflux RND transporter periplasmic adaptor subunit": {
-        "gene": "kexV | mdtA | muxA",
+        "gene": "kexV | mdtA | mdtU | muxA",
         "remark": [
             "NF008589.1 | NA | PRK11556"
         ],
@@ -888,6 +848,13 @@
         ],
         "reviewed": "blaOKP"
     },
+    "OKP-D family broad-spectrum class A beta-lactamase": {
+        "gene": "",
+        "remark": [
+            "NF051480.1 | blaOKP-D | NA"
+        ],
+        "reviewed": "blaOKP"
+    },
     "PBP2a family beta-lactam-resistant peptidoglycan transpeptidase": {
         "gene": "",
         "remark": [
@@ -958,6 +925,13 @@
         ],
         "reviewed": "bla*"
     },
+    "PbbA family class A beta-lactamase": {
+        "gene": "",
+        "remark": [
+            "NF058882.1 | blaPBBA | NA"
+        ],
+        "reviewed": "blaPBBA"
+    },
     "Qac family quaternary ammonium compound efflux SMR transporter": {
         "gene": "",
         "remark": [
@@ -986,6 +960,13 @@
             "NF000071.4 | NA | NA"
         ],
         "reviewed": "qnrA"
+    },
+    "QnrB family quinolone resistance pentapeptide repeat protein": {
+        "gene": "",
+        "remark": [
+            "NF000420.1 | NA | NA"
+        ],
+        "reviewed": "qnrB"
     },
     "QnrD family quinolone resistance pentapeptide repeat protein": {
         "gene": "",
@@ -1023,9 +1004,9 @@
         "reviewed": "*"
     },
     "Rmt family 16S rRNA (guanine(1405)-N(7))-methyltransferase": {
-        "gene": "grm | krm",
+        "gene": "grm | krm | nbrB",
         "remark": [
-            "NF000466.2 | NA | NA"
+            "NF000466.3 | rmt | NA"
         ],
         "reviewed": "rmt*"
     },
@@ -1118,7 +1099,7 @@
         "remark": [
             "NF011571.1 | NA | PRK14995"
         ],
-        "reviewed": "*"
+        "reviewed": "smvA"
     },
     "Tet(A)/Tet(B)/Tet(C) family tetracycline efflux MFS transporter": {
         "gene": "",
@@ -1203,21 +1184,12 @@
         ],
         "reviewed": "vga*"
     },
-    "acetyltransferase": {
+    "XCC family class A beta-lactamase": {
         "gene": "",
         "remark": [
-            "NF007807.0 | NA | PRK10514",
-            "NF010621.0 | NA | PRK14014"
+            "NF058869.1 | NA | NA"
         ],
-        "reviewed": "*"
-    },
-    "adenylyl-sulfate kinase": {
-        "gene": "",
-        "remark": [
-            "NF004041.0 | NA | PRK05541",
-            "TIGR00455.1 | cysC | NA"
-        ],
-        "reviewed": "*"
+        "reviewed": "blaXCC"
     },
     "alanine racemase": {
         "gene": "",
@@ -1251,8 +1223,10 @@
             "NF033075.0 | aacA | NA",
             "NF033076.0 | aac(6') | NA",
             "NF043067.1 | aac(6') | NA",
+            "NG_052175.1 | aac(6') | NA",
             "NG_052178.1 | aac(6') | NA",
             "NG_052187.1 | aac(6') | NA",
+            "NG_052189.1 | aacA | NA",
             "NG_052190.1 | aac(6') | NA",
             "NG_052191.1 | aac(6') | NA",
             "NG_052192.1 | aac(6') | NA",
@@ -1262,6 +1236,7 @@
             "NG_052196.1 | aac(6') | NA",
             "NG_052204.1 | aacA | NA",
             "NG_052209.1 | aac(6') | NA",
+            "NG_052254.1 | aac(6') | NA",
             "NG_052263.1 | aac(6') | NA",
             "NG_052284.1 | aac(6') | NA",
             "NG_052292.1 | aac(6') | NA",
@@ -1280,6 +1255,7 @@
             "NG_052450.1 | aac(6') | NA",
             "NG_052451.1 | aac(6') | NA",
             "NG_052466.1 | aac(6') | NA",
+            "NG_052467.1 | aac(6') | NA",
             "NG_052468.1 | aac(6') | NA",
             "NG_052471.1 | aac(6') | NA",
             "NG_052472.1 | aac(6') | NA",
@@ -1312,6 +1288,13 @@
         "gene": "aac(6')*",
         "remark": [
             "NBR017292 | aac(6')-E111 | NA"
+        ],
+        "reviewed": "aac(6')*"
+    },
+    "aminoglycoside 6'-N-acetyltransferase AacA34": {
+        "gene": "aac(6')*",
+        "remark": [
+            "NF000123.2 | aacA34 | NA"
         ],
         "reviewed": "aac(6')*"
     },
@@ -1352,7 +1335,7 @@
         "reviewed": "aph(2'')-I"
     },
     "aminoglycoside adenylyltransferase family protein": {
-        "gene": "",
+        "gene": "ant(9)-I",
         "remark": [
             "NF010309.0 | NA | PRK13746"
         ],
@@ -1364,13 +1347,6 @@
             "NF012212.1 | ant(9) | NA"
         ],
         "reviewed": "ant(9)*"
-    },
-    "aminoglycoside nucleotidyltransferase ANT(9)-Ia": {
-        "gene": "",
-        "remark": [
-            "NG_047397.1 | ant(9) | NA"
-        ],
-        "reviewed": "ant(9)-I"
     },
     "bacitracin resistance ABC transporter permease subunit BcrB": {
         "gene": "",
@@ -1407,6 +1383,13 @@
         ],
         "reviewed": "lysX"
     },
+    "bifunctional wHTH transcription factor/aminoglycoside nucleotidyltransferase AadA34": {
+        "gene": "",
+        "remark": [
+            "NF058912.1 | aadA34 | NA"
+        ],
+        "reviewed": "ant(3'')-I"
+    },
     "bleomycin binding protein": {
         "gene": "blmS",
         "remark": [
@@ -1436,11 +1419,11 @@
         "reviewed": "bla*"
     },
     "chloramphenicol hydrolase": {
-        "gene": "estDL",
+        "gene": "estDL136",
         "remark": [
             "NF033149.0 | estDL136 | NA"
         ],
-        "reviewed": "estDL"
+        "reviewed": "estDL136"
     },
     "chloramphenicol/florfenicol efflux MFS transporter FexA": {
         "gene": "fexA",
@@ -1464,10 +1447,11 @@
         "reviewed": "floR"
     },
     "class A beta-lactamase": {
-        "gene": "bla* | blaF | blaM | blaR39 | blaS | hugA",
+        "gene": "bla* | blaF | blaKSA | blaM | blaOIH | blaR39 | blaS | czoA | hugA",
         "remark": [
             "NF012167.0 | bla | NA",
-            "NF033103.1 | bla | NA"
+            "NF033103.1 | bla | NA",
+            "NF058777.1 | NA | NA"
         ],
         "reviewed": "bla*"
     },
@@ -1479,7 +1463,7 @@
         "reviewed": "bla3"
     },
     "class A beta-lactamase, subclass A2": {
-        "gene": "bla*",
+        "gene": "bla* | blaBTA | blaCST",
         "remark": [
             "NF012099.1 | bla | NA"
         ],
@@ -1500,7 +1484,7 @@
         "reviewed": "bla*"
     },
     "class D beta-lactamase": {
-        "gene": "blaOXA",
+        "gene": "",
         "remark": [
             "NF000270.1 | blaOXA | NA",
             "NF000463.2 | blaOXA | NA",
@@ -1509,7 +1493,7 @@
         "reviewed": "bla*"
     },
     "class I SAM-dependent methyltransferase": {
-        "gene": "cmnU | kmr | llmA | nbrB",
+        "gene": "cmnU | kmr | llmA",
         "remark": [
             "NF005379.0 | NA | PRK06922"
         ],
@@ -1559,13 +1543,6 @@
         ],
         "reviewed": "*"
     },
-    "efflux MFS transporter KmrA": {
-        "gene": "",
-        "remark": [
-            "NBR006512 | kmrA | NA"
-        ],
-        "reviewed": "*"
-    },
     "efflux RND transporter periplasmic adaptor subunit VmeG": {
         "gene": "",
         "remark": [
@@ -1594,13 +1571,6 @@
         ],
         "reviewed": "*"
     },
-    "efflux RND transporter permease subunit VmeQ": {
-        "gene": "",
-        "remark": [
-            "NBR006408 | vmeQ | NA"
-        ],
-        "reviewed": "*"
-    },
     "elongation factor G": {
         "gene": "",
         "remark": [
@@ -1620,13 +1590,6 @@
             "NF003842.0 | NA | PRK05421"
         ],
         "reviewed": "*"
-    },
-    "extended-spectrum class A beta-lactamase OXY-5-15": {
-        "gene": "",
-        "remark": [
-            "NG_245100.1 | blaOXY | NA"
-        ],
-        "reviewed": "blaOXY"
     },
     "fatty acid resistance MFS efflux transporter adaptor subunit FarA": {
         "gene": "",
@@ -1650,16 +1613,9 @@
         "reviewed": "qepA"
     },
     "fosfomycin resistance glutathione transferase": {
-        "gene": "",
+        "gene": "fosG",
         "remark": [
             "NF000496.2 | fos | NA"
-        ],
-        "reviewed": "fos*"
-    },
-    "fosfomycin resistance glutathione transferase FosLL": {
-        "gene": "fos*",
-        "remark": [
-            "NF033405.1 | fosLL | NA"
         ],
         "reviewed": "fos*"
     },
@@ -1709,6 +1665,13 @@
         ],
         "reviewed": "lpxF"
     },
+    "lipid A C1-phosphatase": {
+        "gene": "lpxE",
+        "remark": [
+            "NBR016734 | lpxE | NA"
+        ],
+        "reviewed": "lpxE"
+    },
     "lipid A C4-phosphatase": {
         "gene": "",
         "remark": [
@@ -1744,6 +1707,20 @@
         ],
         "reviewed": "macB"
     },
+    "macrolide efflux RND transporter periplasmic adaptor subunit EtsA": {
+        "gene": "",
+        "remark": [
+            "NBR017364 | etsA | NA"
+        ],
+        "reviewed": "*"
+    },
+    "macrolide resistance 23S rRNA methyltransferase MrmA": {
+        "gene": "",
+        "remark": [
+            "NF058836.1 | mrmA | NA"
+        ],
+        "reviewed": "mrmA"
+    },
     "macrolide-inactivating glycosyltransferase": {
         "gene": "mgt",
         "remark": [
@@ -1764,13 +1741,6 @@
             "NF003152.0 | fosB | PRK04101"
         ],
         "reviewed": "fosB"
-    },
-    "methyl viologen efflux MFS transporter SmvA": {
-        "gene": "",
-        "remark": [
-            "NBR006371 | smvA | NA"
-        ],
-        "reviewed": "*"
     },
     "multidrug ABC transporter ATP-binding protein/permease ErfC": {
         "gene": "efrC",
@@ -1822,7 +1792,7 @@
         "reviewed": "vcaM"
     },
     "multidrug efflux ABC transporter permease/ATP-binding subunit SmdA": {
-        "gene": "smdA",
+        "gene": "",
         "remark": [
             "NBR006374 | smdA | NA"
         ],
@@ -1870,6 +1840,20 @@
         ],
         "reviewed": "emeA"
     },
+    "multidrug efflux MFS transporter MdrL": {
+        "gene": "",
+        "remark": [
+            "NBR007177 | mdrL | NA"
+        ],
+        "reviewed": "mdrL"
+    },
+    "multidrug efflux MFS transporter YnfM/SxtP(Kp)": {
+        "gene": "sxtP",
+        "remark": [
+            "NF058699.1 | ynfM | NA"
+        ],
+        "reviewed": "*"
+    },
     "multidrug efflux MFS transporter adaptor subunit VceA": {
         "gene": "",
         "remark": [
@@ -1886,13 +1870,6 @@
         ],
         "reviewed": "emrA"
     },
-    "multidrug efflux MFS transporter periplasmic adaptor subunit EmrK": {
-        "gene": "",
-        "remark": [
-            "NBR006368 | emrK | NA"
-        ],
-        "reviewed": "*"
-    },
     "multidrug efflux MFS transporter permease subunit EmrB": {
         "gene": "emrB | kpnH",
         "remark": [
@@ -1901,13 +1878,6 @@
             "NF000391.1 | emrB | NA"
         ],
         "reviewed": "emrB"
-    },
-    "multidrug efflux MFS transporter permease subunit EmrY": {
-        "gene": "",
-        "remark": [
-            "NBR006369 | emrY | NA"
-        ],
-        "reviewed": "*"
     },
     "multidrug efflux RND transporter AdeABC outer membrane channel subunit AdeC": {
         "gene": "",
@@ -1922,13 +1892,6 @@
             "NBR008265 | tbtM | NA"
         ],
         "reviewed": "tbtM"
-    },
-    "multidrug efflux RND transporter outer membrane subunit AdeH": {
-        "gene": "",
-        "remark": [
-            "NBR006461 | adeH | NA"
-        ],
-        "reviewed": "adeH"
     },
     "multidrug efflux RND transporter outer membrane subunit OprZ": {
         "gene": "ainZ",
@@ -1958,13 +1921,6 @@
         ],
         "reviewed": "sdeX"
     },
-    "multidrug efflux RND transporter periplasmic adaptor subunit TMexC": {
-        "gene": "",
-        "remark": [
-            "NBR014289 | tmexC | NA"
-        ],
-        "reviewed": "tmexC"
-    },
     "multidrug efflux RND transporter periplasmic adaptor subunit VexA": {
         "gene": "",
         "remark": [
@@ -1980,7 +1936,7 @@
         "reviewed": "acrD"
     },
     "multidrug efflux RND transporter permease subunit": {
-        "gene": "abeD | amrB | smeH | smeZ",
+        "gene": "abeD | acrB | ainD | amrB | axyU | mexD | parY | sme(B) | smeH | smeZ",
         "remark": [
             "NF000282.2 | NA | NA",
             "NF007131.0 | NA | PRK09577",
@@ -2039,13 +1995,6 @@
         ],
         "reviewed": "sdeY"
     },
-    "multidrug efflux RND transporter permease subunit TMexD": {
-        "gene": "",
-        "remark": [
-            "NBR014290 | tmexD | NA"
-        ],
-        "reviewed": "tmexD"
-    },
     "multidrug efflux RND transporter permease subunit TbtB": {
         "gene": "",
         "remark": [
@@ -2066,13 +2015,6 @@
             "NBR006335 | vexB | NA"
         ],
         "reviewed": "vexB"
-    },
-    "multidrug efflux RND transporter permease subunit VmeV": {
-        "gene": "",
-        "remark": [
-            "NBR006402 | vmeV | NA"
-        ],
-        "reviewed": "*"
     },
     "multidrug efflux transporter outer membrane subunit OpcM": {
         "gene": "",
@@ -2123,6 +2065,13 @@
             "NF007767.1 | mdtJ | PRK10452"
         ],
         "reviewed": "mdtJ"
+    },
+    "novobiocin/fidaxomicin glycosyltransferase Ngt-1": {
+        "gene": "ngt-1",
+        "remark": [
+            "NBR018023 | NA | NA"
+        ],
+        "reviewed": "ngt-1"
     },
     "nucleotide exchange factor GrpE": {
         "gene": "",
@@ -2191,6 +2140,13 @@
         ],
         "reviewed": "tlmA"
     },
+    "phospho-N-acetylmuramoyl-pentapeptide-transferase": {
+        "gene": "",
+        "remark": [
+            "TIGR00445.1 | mraY | NA"
+        ],
+        "reviewed": "*"
+    },
     "phosphoenolpyruvate synthase": {
         "gene": "rphB",
         "remark": [
@@ -2219,10 +2175,10 @@
         ],
         "reviewed": "*"
     },
-    "phosphopantetheine-binding protein": {
+    "photosystem II reaction center protein T": {
         "gene": "",
         "remark": [
-            "NF006617.0 | NA | PRK09184"
+            "NF008825.0 | NA | PRK11875"
         ],
         "reviewed": "*"
     },
@@ -2303,7 +2259,7 @@
         "reviewed": "*"
     },
     "ribosomal protection-like ABC-F family protein": {
-        "gene": "tva(D) | vmlR",
+        "gene": "lsa(F) | tva(D) | vmlR",
         "remark": [
             "NF000355.4 | abc-f | NA"
         ],
@@ -2352,25 +2308,25 @@
         "reviewed": "*"
     },
     "solvent efflux RND transporter outer membrane subunit SrpC": {
-        "gene": "",
+        "gene": "ttgI",
         "remark": [
             "NBR006425 | srpC | NA"
         ],
-        "reviewed": "*"
+        "reviewed": "ttgI"
     },
     "solvent efflux RND transporter periplasmic adaptor subunit SrpA": {
         "gene": "",
         "remark": [
             "NBR006423 | srpA | NA"
         ],
-        "reviewed": "*"
+        "reviewed": "ttgG"
     },
     "solvent efflux RND transporter permease subunit SrpB": {
-        "gene": "",
+        "gene": "ttgH",
         "remark": [
             "NBR006424 | srpB | NA"
         ],
-        "reviewed": "*"
+        "reviewed": "ttgH"
     },
     "streptomycin adenylyltransferase Str": {
         "gene": "ant(6)*",
@@ -2420,7 +2376,7 @@
         "remark": [
             "NF033476.1 | NA | NA"
         ],
-        "reviewed": "tet*"
+        "reviewed": "*"
     },
     "tetracycline efflux ABC transporter Tet(46) subunit A": {
         "gene": "tetA(46)",
@@ -2464,13 +2420,6 @@
         ],
         "reviewed": "tetB(60)"
     },
-    "tetracycline efflux MFS transporter Tcr3": {
-        "gene": "tcrC",
-        "remark": [
-            "NF000009.1 | tcr3 | NA"
-        ],
-        "reviewed": "tcrC"
-    },
     "tetracycline efflux Na+/H+ antiporter family transporter Tet(35)": {
         "gene": "tet(35)",
         "remark": [
@@ -2484,6 +2433,13 @@
             "NBR013858 | tet(O/32/O) | NA"
         ],
         "reviewed": "tet(32)"
+    },
+    "tetracycline resistance ribosomal protection mosaic protein Tet(O/W)": {
+        "gene": "tet(W)",
+        "remark": [
+            "NBR013895 | tet(O/W) | NA"
+        ],
+        "reviewed": "tet(W)"
     },
     "tetracycline resistance ribosomal protection mosaic protein Tet(O/W/32/O)": {
         "gene": "tet(W)",
@@ -2576,10 +2532,45 @@
         ],
         "reviewed": "catA"
     },
+    "type A-1 chloramphenicol O-acetyltransferase": {
+        "gene": "catA",
+        "remark": [
+            "NBR018402 | catA1 | NA"
+        ],
+        "reviewed": "catA"
+    },
+    "type A-4 chloramphenicol O-acetyltransferase": {
+        "gene": "catA",
+        "remark": [
+            "NBR017868 | catA4 | NA"
+        ],
+        "reviewed": "catA"
+    },
+    "type A-5 chloramphenicol O-acetyltransferase": {
+        "gene": "catA",
+        "remark": [
+            "NBR018403 | catA5 | NA"
+        ],
+        "reviewed": "catA"
+    },
+    "type A-7 chloramphenicol O-acetyltransferase": {
+        "gene": "catA",
+        "remark": [
+            "NBR018401 | catA7 | NA"
+        ],
+        "reviewed": "catA"
+    },
     "type B chloramphenicol O-acetyltransferase": {
         "gene": "catB",
         "remark": [
             "NF000490.1 | catB | NA"
+        ],
+        "reviewed": "catB"
+    },
+    "type B-1 chloramphenicol O-acetyltransferase": {
+        "gene": "",
+        "remark": [
+            "NF058945.1 | NA | NA"
         ],
         "reviewed": "catB"
     },
