@@ -7,8 +7,8 @@ SARG+ is a manually curated database of Antibiotic Resistance Genes (ARGs), desi
 
 **SARG+** ([sarg.fa](https://github.com/xinehc/sarg-curation/blob/master/sarg.fa)) consists of two components:
 
-1. **SARG+ reference** ([sarg_ref.fa](https://github.com/xinehc/sarg-curation/blob/master/sarg_ref.fa)): Contains only experimentally validated sequences.
-2. **SARG+ extension** ([sarg_ext.fa](https://github.com/xinehc/sarg-curation/blob/master/sarg_ext.fa)): Contains computationally derived homologs of the reference sequences.
+1. **SARG+ reference** ([sarg_ref.fa](https://github.com/xinehc/sarg-curation/blob/master/sarg_ref.fa)): experimentally validated sequences.
+2. **SARG+ extension** ([sarg_ext.fa](https://github.com/xinehc/sarg-curation/blob/master/sarg_ext.fa)): computationally derived homologs of the reference sequences.
 
 **SARG+** is embedded in the following two pipelines for short- or long-read metagenomic ARG profiling:
 + **Lynx** (https://github.com/xinehc/lynx) (short-read, beta-testing)
@@ -96,26 +96,23 @@ wget -q -O reference/NDARO/AMRProt.fa https://ftp.ncbi.nlm.nih.gov/pathogen/Anti
 
 ## Run
 
-We provide a series of Jupyter notebooks for step-wise construction of SARG+:
+The following Jupyter notebooks enable step-by-step construction of SARG+:
 
 1. `n1-parse-refs.ipynb`
-   - Parses NDARO and sequences to create a raw reference. Curates the reference according to `reference/reference.json5`, producing the initial SARG+ reference database.
+    - Curates the reference based on NDARO and `reference/reference.json5` to generate SARG+ reference.
 2. `n2-merge-headers.ipynb`
-   - Standardizes the headers of SARG+ reference sequences according to `ipg`.
+    - Standardizes the headers of SARG+ reference according to `ipg`.
 3. `n3-parse-evidence.ipynb`
-   - Finds sequences annotated through the same evidence (BlastRules and Hidden Markov Models) as SARG+ reference sequences.
+    - Identifies sequences from RefSeq annotated using the same evidence as SARG+ reference.
 4. `n4-remove-dups.ipynb`
-   - Removes duplicated and cross-mapped sequences by clustering.
+    - Removes duplicate and cross-mapped sequences through clustering.
 
 ## Output
 
-- **Summary File:** `misc/summary.tsv` provides a summary of SARG+ reference sequences, including their types, subtypes, and sources.
-- **Evidence File:** `misc/evidence.tsv` lists all evidence used for creating SARG+ extension.
-- **Counts:** `misc/counts.tsv` displays the counts of different ARGs for SARG+, SARG+ reference, and SARG+ extension.
-- **Sequences:**
-  - `sarg.fa`: combined reference and extension sequences.
-  - `sarg_ref.fa`: the reference component of SARG+.
-  - `sarg_ext.fa`: the extension component of SARG+.
+- `sarg.fa`: combined SARG+ reference and SARG+ extension sequences in FASTA format.
+- `misc/summary.tsv`: summary of SARG+ reference, including their types, subtypes, and sources.
+- `misc/evidence.tsv`: evidence used for SARG+ extension.
+- `misc/counts.tsv`: sequence counts for SARG+ reference, SARG+ extension, and SARG+.
 
 ## Contribution
 

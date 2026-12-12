@@ -1,4 +1,4 @@
-system	subtype	description
+superfamily	subtype	description
 ABC	abcA	ABC transporter ATP-binding protein
 ABC	bmrA	multidrug resistance ABC transporter ATP-binding protein/permease BmrA
 ABC	bmrC	multidrug ABC transporter ATP-binding protein BmrC
@@ -198,6 +198,7 @@ OMP	oprA	multidrug efflux transporter outer membrane subunit OprA
 OMP	oprB	efflux RND transporter outer membrane subunit OprB
 OMP	oprB	efflux transporter outer membrane subunit
 OMP	oprC	efflux transporter outer membrane subunit
+OMP	oprC	multidrug efflux RND transporter outer membrane subunit OprC
 OMP	oprC	multidrug efflux system outer membrane protein OpcM
 OMP	oprC	multidrug efflux transporter outer membrane subunit OpcM
 OMP	oprJ	multidrug efflux transporter outer membrane subunit OprJ
