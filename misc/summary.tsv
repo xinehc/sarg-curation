@@ -84,11 +84,13 @@ aminoglycoside	aac(6')*	WP_041550454.1	NCBI|aminoglycoside|aac(6')|WP_041550454.
 aminoglycoside	aac(6')*	WP_043911783.1	NCBI|aminoglycoside|aac(6')|WP_043911783.1	aminoglycoside 6'-N-acetyltransferase [Kitasatospora griseola]	K00663 aminoglycoside 6'-N-acetyltransferase
 aminoglycoside	aac(6')*	WP_044424439.1	NCBI|aminoglycoside|aac(6')-31|WP_044424439.1	aminoglycoside N-acetyltransferase AAC(6')-31 [Pseudomonadota]	K19301 aminoglycoside 6'-N-acetyltransferase II
 aminoglycoside	aac(6')*	WP_046502149.1	NCBI|aminoglycoside|aac(6')|WP_046502149.1	aminoglycoside 6'-N-acetyltransferase [Streptomyces odonnellii]	K00663 aminoglycoside 6'-N-acetyltransferase
+aminoglycoside	aac(6')*	WP_046897272.1	NCBI|aminoglycoside|aac(6')|WP_046897272.1	aminoglycoside 6'-N-acetyltransferase [Serratia]	K18816 aminoglycoside 6'-N-acetyltransferase I
 aminoglycoside	aac(6')*	WP_046928126.1	NCBI|aminoglycoside|aac(6')|WP_046928126.1	aminoglycoside 6'-N-acetyltransferase [Streptomyces lydicus]	K00663 aminoglycoside 6'-N-acetyltransferase
 aminoglycoside	aac(6')*	WP_046930149.1	NCBI|aminoglycoside|aac(6')|WP_046930149.1	aminoglycoside 6'-N-acetyltransferase [Streptomyces lydicus]	K00663 aminoglycoside 6'-N-acetyltransferase
 aminoglycoside	aac(6')*	WP_047139664.1	NCBI|aminoglycoside|aac(6')|WP_047139664.1	aminoglycoside 6'-N-acetyltransferase [Streptomyces sp. KE1]	K00663 aminoglycoside 6'-N-acetyltransferase
 aminoglycoside	aac(6')*	WP_047467383.1	NCBI|aminoglycoside|aac(6')|WP_047467383.1	aminoglycoside 6'-N-acetyltransferase [Streptomyces sp. M10]	K00663 aminoglycoside 6'-N-acetyltransferase
 aminoglycoside	aac(6')*	WP_049031504.1	NCBI|aminoglycoside|aac(6')|WP_049031504.1	aminoglycoside 6'-N-acetyltransferase [Pseudomonadota]	K19301 aminoglycoside 6'-N-acetyltransferase II
+aminoglycoside	aac(6')*	WP_049443010.1	NCBI|aminoglycoside|aac(6')|WP_049443010.1	aminoglycoside 6'-N-acetyltransferase [Stenotrophomonas]	K18816 aminoglycoside 6'-N-acetyltransferase I
 aminoglycoside	aac(6')*	WP_049646085.1	NCBI|aminoglycoside|aac(6')|WP_049646085.1	aminoglycoside 6'-N-acetyltransferase [Yersinia mollaretii]	K18816 aminoglycoside 6'-N-acetyltransferase I
 aminoglycoside	aac(6')*	WP_049677835.1	NCBI|aminoglycoside|aac(6')|WP_049677835.1	aminoglycoside 6'-N-acetyltransferase [Yersinia mollaretii]	K18816 aminoglycoside 6'-N-acetyltransferase I
 aminoglycoside	aac(6')*	WP_050141558.1	NCBI|aminoglycoside|aac(6')|WP_050141558.1	aminoglycoside 6'-N-acetyltransferase [Yersinia]	K18816 aminoglycoside 6'-N-acetyltransferase I
@@ -106,7 +108,9 @@ aminoglycoside	aac(6')*	WP_063840332.1	NCBI|aminoglycoside|aacA37|WP_063840332.1
 aminoglycoside	aac(6')*	WP_064190968.1	NCBI|aminoglycoside|aac(6')-29|WP_064190968.1	aminoglycoside N-acetyltransferase AAC(6')-29a [Pseudomonas]	K18816 aminoglycoside 6'-N-acetyltransferase I
 aminoglycoside	aac(6')*	WP_064190969.1	NCBI|aminoglycoside|aac(6')-29|WP_064190969.1	aminoglycoside N-acetyltransferase AAC(6')-29b [Gammaproteobacteria]	K18816 aminoglycoside 6'-N-acetyltransferase I
 aminoglycoside	aac(6')*	WP_065217783.1	NCBI|aminoglycoside|aac(6')-E111|WP_065217783.1	aminoglycoside 6'-N-acetyltransferase AAC(6')-E111 [Clostridia]	K18816 aminoglycoside 6'-N-acetyltransferase I
+aminoglycoside	aac(6')*	WP_071846204.1	NCBI|aminoglycoside|aac(6')|WP_071846204.1	aminoglycoside 6'-N-acetyltransferase [Pseudomonadota]	K19301 aminoglycoside 6'-N-acetyltransferase II
 aminoglycoside	aac(6')*	WP_071846213.1	NCBI|aminoglycoside|aacA32|WP_071846213.1	aminoglycoside 6'-N-acetyltransferase [Pseudomonas putida]	K19301 aminoglycoside 6'-N-acetyltransferase II
+aminoglycoside	aac(6')*	WP_071846239.1	NCBI|aminoglycoside|aac(6')|WP_071846239.1	aminoglycoside 6'-N-acetyltransferase [Enterobacteriaceae]	K19301 aminoglycoside 6'-N-acetyltransferase II
 aminoglycoside	aac(6')*	WP_071846255.1	NCBI|aminoglycoside|aacA34|WP_071846255.1	aminoglycoside 6'-N-acetyltransferase AacA34 [Klebsiella pneumoniae]	K18816 aminoglycoside 6'-N-acetyltransferase I
 aminoglycoside	aac(6')*	WP_071846259.1	NCBI|aminoglycoside|aac(6')|WP_071846259.1	aminoglycoside 6'-N-acetyltransferase [uncultured bacterium]	K19278 aminoglycoside 6'-N-acetyltransferase Ib
 aminoglycoside	aac(6')*	WP_071846260.1	NCBI|aminoglycoside|aac(6')|WP_071846260.1	aminoglycoside 6'-N-acetyltransferase [uncultured bacterium]	K19301 aminoglycoside 6'-N-acetyltransferase II
@@ -132,7 +136,7 @@ aminoglycoside	aac(6')-I	WP_002293989.1	NCBI|aminoglycoside|aac(6')-I|WP_0022939
 aminoglycoside	aac(6')-I	WP_002328174.1	NCBI|aminoglycoside|aac(6')-I|WP_002328174.1	aminoglycoside 6'-N-acetyltransferase [Enterococcus]	K18815 aminoglycoside 6'-N-acetyltransferase I
 aminoglycoside	aac(6')-I	WP_002339746.1	NCBI|aminoglycoside|aac(6')-I|WP_002339746.1	aminoglycoside 6'-N-acetyltransferase [Enterococcus]	K18815 aminoglycoside 6'-N-acetyltransferase I
 aminoglycoside	aac(6')-I	WP_002373947.1	NCBI|aminoglycoside|aac(6')-I|WP_002373947.1	aminoglycoside 6'-N-acetyltransferase [Enterococcus]	K18815 aminoglycoside 6'-N-acetyltransferase I
-aminoglycoside	aac(6')-I	WP_002592614.1	NCBI|aminoglycoside|aac(6')-Im|WP_002592614.1	aminoglycoside N-acetyltransferase AAC(6')-Im [Lachnospiraceae]	K19883 bifunctional aminoglycoside 6'-N-acetyltransferase / aminoglycoside 2''-phosphotransferase
+aminoglycoside	aac(6')-I	WP_002592614.1	NCBI|aminoglycoside|aac(6')-Im|WP_002592614.1	aminoglycoside N-acetyltransferase AAC(6')-Im [Bacteria]	K19883 bifunctional aminoglycoside 6'-N-acetyltransferase / aminoglycoside 2''-phosphotransferase
 aminoglycoside	aac(6')-I	WP_003159191.1	NCBI|aminoglycoside|aac(6')-Ib|WP_003159191.1	aminoglycoside N-acetyltransferase AAC(6')-Ib4 [Bacteria]	K19278 aminoglycoside 6'-N-acetyltransferase Ib
 aminoglycoside	aac(6')-I	WP_003159545.1	NCBI|aminoglycoside|aac(6')|WP_003159545.1	aminoglycoside 6'-N-acetyltransferase AAC(6')-Iae [Gammaproteobacteria]	K18815 aminoglycoside 6'-N-acetyltransferase I
 aminoglycoside	aac(6')-I	WP_004652049.1	NCBI|aminoglycoside|aac(6')-I|WP_004652049.1	aminoglycoside N-acetyltransferase AAC(6')-Iv [Acinetobacter]	K18816 aminoglycoside 6'-N-acetyltransferase I
@@ -542,7 +546,7 @@ aminoglycoside	ant(4')-II	WP_063840508.1	NCBI|aminoglycoside|ant(4')-IIa|WP_0638
 aminoglycoside	ant(4')-II	WP_063840509.1	NCBI|aminoglycoside|ant(4')-IIb|WP_063840509.1	aminoglycoside nucleotidyltransferase ANT(4')-IIb [Pseudomonas aeruginosa]	K17882 kanamycin nucleotidyltransferase
 aminoglycoside	ant(6)*	WP_001255868.1	NCBI|aminoglycoside|aadE|WP_001255868.1	aminoglycoside 6-adenylyltransferase AadE [Bacteria]	K05593 aminoglycoside 6-adenylyltransferase
 aminoglycoside	ant(6)*	WP_001258486.1	NCBI|aminoglycoside|str|WP_001258486.1	streptomycin adenylyltransferase Str [Bacteria]	K05593 aminoglycoside 6-adenylyltransferase
-aminoglycoside	ant(6)*	WP_003013318.1	NCBI|aminoglycoside|aadS|WP_003013318.1	aminoglycoside 6-adenylyltransferase AadS [Bacteroidota]	K05593 aminoglycoside 6-adenylyltransferase
+aminoglycoside	ant(6)*	WP_003013318.1	NCBI|aminoglycoside|aadS|WP_003013318.1	aminoglycoside 6-adenylyltransferase AadS [Bacteria]	K05593 aminoglycoside 6-adenylyltransferase
 aminoglycoside	ant(6)*	WP_003229862.1	NCBI|aminoglycoside|aadK|WP_003229862.1	aminoglycoside 6-adenylyltransferase AadK [Bacillus]	K05593 aminoglycoside 6-adenylyltransferase
 aminoglycoside	ant(6)*	WP_010711054.1	NCBI|aminoglycoside|str|WP_010711054.1	streptomycin adenylyltransferase Str [Bacteria]	K05593 aminoglycoside 6-adenylyltransferase
 aminoglycoside	ant(6)*	WP_031916103.1	NCBI|aminoglycoside|str|WP_031916103.1	streptomycin adenylyltransferase Str [Bacteria]	K05593 aminoglycoside 6-adenylyltransferase
@@ -644,8 +648,8 @@ aminoglycoside	aph(6)-I	WP_063842181.1	NCBI|aminoglycoside|aph(6)-Ia|WP_06384218
 aminoglycoside	aph(6)-I	WP_063842183.1	NCBI|aminoglycoside|aph(6)-Id|WP_063842183.1	aminoglycoside O-phosphotransferase APH(6)-Id [Pseudomonas aeruginosa]	K04343 streptomycin 6-kinase
 aminoglycoside	aph(6)-I	WP_063842184.1	NCBI|aminoglycoside|aph(6)-Id|WP_063842184.1	aminoglycoside O-phosphotransferase APH(6)-Id [Salmonella enterica]	K04343 streptomycin 6-kinase
 aminoglycoside	aph(7'')-I	WP_063842185.1	NCBI|aminoglycoside|aph(7'')-Ia|WP_063842185.1	aminoglycoside O-phosphotransferase APH(7'')-Ia [Streptomyces hygroscopicus]	K17880 hygromycin-B 7''-O-kinase
-aminoglycoside	aph(9)-I	WCI13724.1	REF|aminoglycoside|aph(9)-Ic1|WCI13724.1	aminoglycoside phosphotransferase family protein [Stenotrophomonas]	K18844 spectinomycin phosphotransferase
-aminoglycoside	aph(9)-I	WCI13726.1	REF|aminoglycoside|aph(9)-Ic|WCI13726.1	aminoglycoside phosphotransferase family protein [Stenotrophomonas]	K18844 spectinomycin phosphotransferase
+aminoglycoside	aph(9)-I	WCI13724.1	REF|aminoglycoside|aph(9)-Ic1|WCI13724.1	aminoglycoside O-phosphotransferase APH(9)-Ic [Stenotrophomonas]	K18844 spectinomycin phosphotransferase
+aminoglycoside	aph(9)-I	WCI13726.1	REF|aminoglycoside|aph(9)-Ic|WCI13726.1	aminoglycoside O-phosphotransferase APH(9)-Ic [Stenotrophomonas]	K18844 spectinomycin phosphotransferase
 aminoglycoside	aph(9)-I	WP_011215574.1	NCBI|aminoglycoside|aph(9)-Ia|WP_011215574.1	aminoglycoside O-phosphotransferase APH(9)-Ia [Legionella pneumophila]	K18844 spectinomycin phosphotransferase
 aminoglycoside	aph(9)-I	WP_038839037.1	NCBI|aminoglycoside|aph(9)-Ia|WP_038839037.1	aminoglycoside O-phosphotransferase APH(9)-Ia [Legionella pneumophila]	K18844 spectinomycin phosphotransferase
 aminoglycoside	aph(9)-I	WP_063842186.1	NCBI|aminoglycoside|aph(9)-Ib|WP_063842186.1	aminoglycoside O-phosphotransferase APH(9)-Ib [Streptomyces netropsis]	K18844 spectinomycin phosphotransferase
@@ -714,7 +718,7 @@ bacitracin	bceA	WP_010900038.1	REF|bacitracin|bceA|WP_010900038.1	ABC transporte
 bacitracin	bceB	AAK99617.1	REF|bacitracin|bceB|AAK99617.1	ABC transporter permease [Streptococcus pneumoniae]	K19084 bacitracin transport system permease protein
 bacitracin	bceB	AAM99858.1	REF|bacitracin|bceB|AAM99858.1	FtsX-like permease family protein [Streptococcus]	K19084 bacitracin transport system permease protein
 bacitracin	bceB	AAN58708.1	REF|bacitracin|bceB|AAN58708.1	ABC transporter permease [Streptococcus mutans]	K19084 bacitracin transport system permease protein
-bacitracin	bceB	ABJ66486.1	REF|bacitracin|bceB|ABJ66486.1	ABC transporter permease [Streptococcus thermophilus]	K19084 bacitracin transport system permease protein
+bacitracin	bceB	ABJ66486.1	REF|bacitracin|bceB|ABJ66486.1	ABC transporter permease [Streptococcus]	K19084 bacitracin transport system permease protein
 bacitracin	bceB	ATZ03591.1	REF|bacitracin|bceB|ATZ03591.1	ABC transporter permease [Streptococcus suis]	K19084 bacitracin transport system permease protein
 bacitracin	bceB	O34741	REF|bacitracin|bceB|sp|O34741|BCEB_BACSU	bacitracin ABC transporter permease BceB [Bacillus]	K11632 bacitracin transport system permease protein
 bacitracin	bceB	WP_003177730.1	REF|bacitracin|bceB|WP_003177730.1	FtsX-like permease family protein [Bacillus]	K11632 bacitracin transport system permease protein
@@ -806,7 +810,7 @@ beta-lactam	blaACT	WP_032679412.1	NCBI|beta-lactam|blaACT|WP_032679412.1	cephalo
 beta-lactam	blaACT	WP_033487869.1	NCBI|beta-lactam|blaACT|WP_033487869.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-56 [Enterobacter]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaACT	WP_039261009.1	NCBI|beta-lactam|blaACT|WP_039261009.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-93 [Enterobacter]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaACT	WP_039272978.1	NCBI|beta-lactam|blaACT|WP_039272978.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-37 [Enterobacter cloacae complex]	K19215 beta-lactamase class C ACT/MIR
-beta-lactam	blaACT	WP_040117106.1	NCBI|beta-lactam|blaACT|WP_040117106.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-42 [Enterobacter cloacae complex]	K19215 beta-lactamase class C ACT/MIR
+beta-lactam	blaACT	WP_040117106.1	NCBI|beta-lactam|blaACT|WP_040117106.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-42 [Enterobacter]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaACT	WP_045261282.1	NCBI|beta-lactam|blaACT|WP_045261282.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-49 [Enterobacter]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaACT	WP_045269678.1	NCBI|beta-lactam|blaACT|WP_045269678.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-51 [Enterobacter kobei]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaACT	WP_045282250.1	NCBI|beta-lactam|blaACT|WP_045282250.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-143 [Enterobacter]	K19215 beta-lactamase class C ACT/MIR
@@ -833,7 +837,7 @@ beta-lactam	blaACT	WP_048980831.1	NCBI|beta-lactam|blaACT|WP_048980831.1	cephalo
 beta-lactam	blaACT	WP_049134845.1	NCBI|beta-lactam|blaACT|WP_049134845.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-89 [Enterobacteriaceae]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaACT	WP_049138506.1	NCBI|beta-lactam|blaACT|WP_049138506.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-146 [Enterobacter]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaACT	WP_050861789.1	NCBI|beta-lactam|blaACT|WP_050861789.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-64 [Enterobacter]	K19215 beta-lactamase class C ACT/MIR
-beta-lactam	blaACT	WP_058652386.1	NCBI|beta-lactam|blaACT|WP_058652386.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-115 [Enterobacter cloacae complex]	K19215 beta-lactamase class C ACT/MIR
+beta-lactam	blaACT	WP_058652386.1	NCBI|beta-lactam|blaACT|WP_058652386.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-115 [Enterobacter]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaACT	WP_058690324.1	NCBI|beta-lactam|blaACT|WP_058690324.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-102 [Enterobacter cloacae complex]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaACT	WP_059306485.1	NCBI|beta-lactam|blaACT|WP_059306485.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-131 [Enterobacter]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaACT	WP_059347269.1	NCBI|beta-lactam|blaACT|WP_059347269.1	cephalosporin-hydrolyzing class C beta-lactamase ACT-4 [Enterobacter asburiae]	K19215 beta-lactamase class C ACT/MIR
@@ -1173,7 +1177,7 @@ beta-lactam	blaADC	WP_068981615.1	NCBI|beta-lactam|blaADC|WP_068981615.1	extende
 beta-lactam	blaADC	WP_068981616.1	NCBI|beta-lactam|blaADC|WP_068981616.1	extended-spectrum class C beta-lactamase ADC-84 [Acinetobacter baumannii]	K20319 beta-lactamase class C ADC
 beta-lactam	blaADC	WP_068981617.1	NCBI|beta-lactam|blaADC|WP_068981617.1	extended-spectrum class C beta-lactamase ADC-85 [Acinetobacter sp. MRSN7616]	K20319 beta-lactamase class C ADC
 beta-lactam	blaADC	WP_068981618.1	NCBI|beta-lactam|blaADC|WP_068981618.1	extended-spectrum class C beta-lactamase ADC-86 [Acinetobacter sp. MRSN7664]	K20319 beta-lactamase class C ADC
-beta-lactam	blaADC	WP_068981619.1	NCBI|beta-lactam|blaADC|WP_068981619.1	extended-spectrum class C beta-lactamase ADC-87 [Acinetobacter baumannii]	K20319 beta-lactamase class C ADC
+beta-lactam	blaADC	WP_068981619.1	NCBI|beta-lactam|blaADC|WP_068981619.1	extended-spectrum class C beta-lactamase ADC-87 [Acinetobacter]	K20319 beta-lactamase class C ADC
 beta-lactam	blaADC	WP_068981620.1	NCBI|beta-lactam|blaADC|WP_068981620.1	extended-spectrum class C beta-lactamase ADC-89 [Acinetobacter baumannii]	K20319 beta-lactamase class C ADC
 beta-lactam	blaADC	WP_068981621.1	NCBI|beta-lactam|blaADC|WP_068981621.1	extended-spectrum class C beta-lactamase ADC-90 [Acinetobacter baumannii]	K20319 beta-lactamase class C ADC
 beta-lactam	blaADC	WP_068981622.1	NCBI|beta-lactam|blaADC|WP_068981622.1	extended-spectrum class C beta-lactamase ADC-91 [Acinetobacter baumannii]	K20319 beta-lactamase class C ADC
@@ -1290,7 +1294,7 @@ beta-lactam	blaADC	WP_256875594.1	NCBI|beta-lactam|blaADC|WP_256875594.1	extende
 beta-lactam	blaADC	WP_256875595.1	NCBI|beta-lactam|blaADC|WP_256875595.1	extended-spectrum class C beta-lactamase ADC-275 [Acinetobacter baumannii]	K20319 beta-lactamase class C ADC
 beta-lactam	blaADC	WP_256875596.1	NCBI|beta-lactam|blaADC|WP_256875596.1	extended-spectrum class C beta-lactamase ADC-276 [Acinetobacter baumannii]	K20319 beta-lactamase class C ADC
 beta-lactam	blaADC	WP_256875597.1	NCBI|beta-lactam|blaADC|WP_256875597.1	extended-spectrum class C beta-lactamase ADC-277 [Acinetobacter baumannii]	K20319 beta-lactamase class C ADC
-beta-lactam	blaADC	WP_256875598.1	NCBI|beta-lactam|blaADC|WP_256875598.1	extended-spectrum class C beta-lactamase ADC-281 [Acinetobacter lactucae]	K20319 beta-lactamase class C ADC
+beta-lactam	blaADC	WP_256875598.1	NCBI|beta-lactam|blaADC|WP_256875598.1	extended-spectrum class C beta-lactamase ADC-281 [Acinetobacter calcoaceticus/baumannii complex]	K20319 beta-lactamase class C ADC
 beta-lactam	blaADC	WP_256875599.1	NCBI|beta-lactam|blaADC|WP_256875599.1	extended-spectrum class C beta-lactamase ADC-282 [Acinetobacter pittii]	K20319 beta-lactamase class C ADC
 beta-lactam	blaADC	WP_257394578.1	NCBI|beta-lactam|blaADC|WP_257394578.1	extended-spectrum class C beta-lactamase ADC-283 [Acinetobacter baumannii]	K20319 beta-lactamase class C ADC
 beta-lactam	blaADC	WP_261470340.1	NCBI|beta-lactam|blaADC|WP_261470340.1	extended-spectrum class C beta-lactamase ADC-312 [Acinetobacter baumannii]	K20319 beta-lactamase class C ADC
@@ -1593,7 +1597,7 @@ beta-lactam	blaCMH	WP_118283990.1	NCBI|beta-lactam|blaCMH|WP_118283990.1	class C
 beta-lactam	blaCMH	WP_139937027.1	NCBI|beta-lactam|blaCMH|WP_139937027.1	class C beta-lactamase CMH-24 [Enterobacter cloacae]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaCMH	WP_155023054.1	NCBI|beta-lactam|blaCMH|WP_155023054.1	class C beta-lactamase CMH-10 [Enterobacter cloacae]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaCMH	WP_156404645.1	NCBI|beta-lactam|blaCMH|WP_156404645.1	class C beta-lactamase CMH-6 [Enterobacter cloacae]	K19215 beta-lactamase class C ACT/MIR
-beta-lactam	blaCMH	WP_231869641.1	NCBI|beta-lactam|blaCMH|WP_231869641.1	class C beta-lactamase CMH-7 [Enterobacter cloacae complex]	K19215 beta-lactamase class C ACT/MIR
+beta-lactam	blaCMH	WP_231869641.1	NCBI|beta-lactam|blaCMH|WP_231869641.1	class C beta-lactamase CMH-7 [Enterobacter]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaCMH	WP_248048813.1	NCBI|beta-lactam|blaCMH|WP_248048813.1	class C beta-lactamase CMH-13 [Enterobacter cloacae]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaCMH	WP_268871847.1	NCBI|beta-lactam|blaCMH|WP_268871847.1	class C beta-lactamase CMH-8 [Enterobacter cloacae]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaCMH	WP_279383145.1	NCBI|beta-lactam|blaCMH|WP_279383145.1	class C beta-lactamase CMH-11 [Enterobacter cloacae]	K19215 beta-lactamase class C ACT/MIR
@@ -2704,7 +2708,7 @@ beta-lactam	blaKPC	WP_262697138.1	NCBI|beta-lactam|blaKPC|WP_262697138.1	inhibit
 beta-lactam	blaKPC	WP_262697139.1	NCBI|beta-lactam|blaKPC|WP_262697139.1	inhibitor-resistant carbapenem-hydrolyzing class A beta-lactamase KPC-144 [Klebsiella pneumoniae]	K18768 beta-lactamase class A KPC
 beta-lactam	blaKPC	WP_262697140.1	NCBI|beta-lactam|blaKPC|WP_262697140.1	inhibitor-resistant carbapenem-hydrolyzing class A beta-lactamase KPC-99 [Klebsiella pneumoniae]	K18768 beta-lactamase class A KPC
 beta-lactam	blaKPC	WP_264254632.1	NCBI|beta-lactam|blaKPC|WP_264254632.1	class A beta-lactamase KPC-148 [Klebsiella pneumoniae]	K18768 beta-lactamase class A KPC
-beta-lactam	blaKPC	WP_265432541.1	NCBI|beta-lactam|blaKPC|WP_265432541.1	inhibitor-resistant carbapenem-hydrolyzing class A beta-lactamase KPC-204 [Klebsiella pneumoniae]	K18768 beta-lactamase class A KPC
+beta-lactam	blaKPC	WP_265432541.1	NCBI|beta-lactam|blaKPC|WP_265432541.1	inhibitor-resistant carbapenem-hydrolyzing class A beta-lactamase KPC-204 [Gammaproteobacteria]	K18768 beta-lactamase class A KPC
 beta-lactam	blaKPC	WP_268871853.1	NCBI|beta-lactam|blaKPC|WP_268871853.1	inhibitor-resistant extended-spectrum class A beta-lactamase KPC-145 [Klebsiella pneumoniae]	K18768 beta-lactamase class A KPC
 beta-lactam	blaKPC	WP_268871854.1	NCBI|beta-lactam|blaKPC|WP_268871854.1	carbapenem-hydrolyzing class A beta-lactamase KPC-146 [Enterobacteriaceae]	K18768 beta-lactamase class A KPC
 beta-lactam	blaKPC	WP_268871855.1	NCBI|beta-lactam|blaKPC|WP_268871855.1	carbapenem-hydrolyzing class A beta-lactamase KPC-147 [Klebsiella pneumoniae]	K18768 beta-lactamase class A KPC
@@ -3151,9 +3155,9 @@ beta-lactam	blaMIR	WP_095429168.1	NCBI|beta-lactam|blaMIR|WP_095429168.1	cephalo
 beta-lactam	blaMIR	WP_099156057.1	NCBI|beta-lactam|blaMIR|WP_099156057.1	cephalosporin-hydrolyzing class C beta-lactamase MIR-22 [Enterobacter cloacae complex]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaMIR	WP_100122263.1	NCBI|beta-lactam|blaMIR|WP_100122263.1	cephalosporin-hydrolyzing class C beta-lactamase MIR-29 [Enterobacteriaceae]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaMIR	WP_152315466.1	NCBI|beta-lactam|blaMIR|WP_152315466.1	cephalosporin-hydrolyzing class C beta-lactamase MIR-23 [Enterobacter cloacae complex]	K19215 beta-lactamase class C ACT/MIR
-beta-lactam	blaMIR	WP_177317028.1	NCBI|beta-lactam|blaMIR|WP_177317028.1	cephalosporin-hydrolyzing class C beta-lactamase MIR-30 [Enterobacter roggenkampii]	K19215 beta-lactamase class C ACT/MIR
+beta-lactam	blaMIR	WP_177317028.1	NCBI|beta-lactam|blaMIR|WP_177317028.1	cephalosporin-hydrolyzing class C beta-lactamase MIR-30 [Enterobacter]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaMIR	WP_367187957.1	NCBI|beta-lactam|blaMIR|WP_367187957.1	cephalosporin-hydrolyzing class C beta-lactamase MIR-27 [Enterobacter roggenkampii]	K19215 beta-lactamase class C ACT/MIR
-beta-lactam	blaMIR	WP_367187958.1	NCBI|beta-lactam|blaMIR|WP_367187958.1	cephalosporin-hydrolyzing class C beta-lactamase MIR-31 [Enterobacter roggenkampii]	K19215 beta-lactamase class C ACT/MIR
+beta-lactam	blaMIR	WP_367187958.1	NCBI|beta-lactam|blaMIR|WP_367187958.1	cephalosporin-hydrolyzing class C beta-lactamase MIR-31 [Enterobacter]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaMIR	WP_367187959.1	NCBI|beta-lactam|blaMIR|WP_367187959.1	cephalosporin-hydrolyzing class C beta-lactamase MIR-32 [Enterobacter roggenkampii]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaMIR	WP_367187960.1	NCBI|beta-lactam|blaMIR|WP_367187960.1	cephalosporin-hydrolyzing class C beta-lactamase MIR-33 [Enterobacter roggenkampii]	K19215 beta-lactamase class C ACT/MIR
 beta-lactam	blaMIR	WP_367187961.1	NCBI|beta-lactam|blaMIR|WP_367187961.1	cephalosporin-hydrolyzing class C beta-lactamase MIR-34 [Enterobacter roggenkampii]	K19215 beta-lactamase class C ACT/MIR
@@ -3201,7 +3205,7 @@ beta-lactam	blaMOX	WP_459076544.1	NCBI|beta-lactam|blaMOX|WP_459076544.1	CMY-1/M
 beta-lactam	blaMOX	WP_459076545.1	NCBI|beta-lactam|blaMOX|WP_459076545.1	CMY-1/MOX family class C beta-lactamase MOX-27 [Aeromonas caviae]	K19095 beta-lactamase class C CMY-1
 beta-lactam	blaMOX	WP_459076546.1	NCBI|beta-lactam|blaMOX|WP_459076546.1	CMY-1/MOX family class C beta-lactamase MOX-28 [Aeromonas hydrophila]	K19095 beta-lactamase class C CMY-1
 beta-lactam	blaMOX	WP_459076547.1	NCBI|beta-lactam|blaMOX|WP_459076547.1	CMY-1/MOX family class C beta-lactamase MOX-29 [Aeromonas hydrophila]	K19095 beta-lactamase class C CMY-1
-beta-lactam	blaMOX	WP_459076548.1	NCBI|beta-lactam|blaMOX|WP_459076548.1	CMY-1/MOX family class C beta-lactamase MOX-30 [Aeromonas hydrophila]	K19095 beta-lactamase class C CMY-1
+beta-lactam	blaMOX	WP_459076548.1	NCBI|beta-lactam|blaMOX|WP_459076548.1	CMY-1/MOX family class C beta-lactamase MOX-30 [Aeromonas]	K19095 beta-lactamase class C CMY-1
 beta-lactam	blaMOX	WP_459076549.1	NCBI|beta-lactam|blaMOX|WP_459076549.1	CMY-1/MOX family class C beta-lactamase MOX-31 [Aeromonas caviae]	K19095 beta-lactamase class C CMY-1
 beta-lactam	blaMOX	WP_486348172.1	NCBI|beta-lactam|blaMOX|WP_486348172.1	CMY-1/MOX family class C beta-lactamase MOX-32 [Enterobacteriaceae]	K19095 beta-lactamase class C CMY-1
 beta-lactam	blaMSI	WP_071766402.1	NCBI|beta-lactam|blaMSI|WP_071766402.1	subclass B3 metallo-beta-lactamase MSI-1 [Massilia sp. SB1-3]	K17837 metallo-beta-lactamase class B
@@ -3699,7 +3703,7 @@ beta-lactam	blaOXA	WP_001025292.1	NCBI|beta-lactam|blaOXA|WP_001025292.1	OXA-51 
 beta-lactam	blaOXA	WP_001046004.1	NCBI|beta-lactam|blaOXA|WP_001046004.1	OXA-23 family carbapenem-hydrolyzing class D beta-lactamase OXA-23 [Gammaproteobacteria]	K18793 beta-lactamase class D OXA-23
 beta-lactam	blaOXA	WP_001334766.1	NCBI|beta-lactam|blaOXA|WP_001334766.1	oxacillin-hydrolyzing class D beta-lactamase OXA-1 [Bacteria]	K18790 beta-lactamase class D OXA-1
 beta-lactam	blaOXA	WP_002002480.1	NCBI|beta-lactam|blaOXA|WP_002002480.1	carbapenem-hydrolyzing class D beta-lactamase OXA-58 [Gammaproteobacteria]	K18972 beta-lactamase class D OXA-58
-beta-lactam	blaOXA	WP_002033109.1	NCBI|beta-lactam|blaOXA|WP_002033109.1	OXA-51 family carbapenem-hydrolyzing class D beta-lactamase OXA-51 [Acinetobacter baumannii]	K18794 beta-lactamase class D OXA-51
+beta-lactam	blaOXA	WP_002033109.1	NCBI|beta-lactam|blaOXA|WP_002033109.1	OXA-51 family carbapenem-hydrolyzing class D beta-lactamase OXA-51 [Acinetobacter]	K18794 beta-lactamase class D OXA-51
 beta-lactam	blaOXA	WP_002047441.1	NCBI|beta-lactam|blaOXA|WP_002047441.1	OXA-51 family carbapenem-hydrolyzing class D beta-lactamase OXA-126 [Acinetobacter baumannii]	K18794 beta-lactamase class D OXA-51
 beta-lactam	blaOXA	WP_002057397.1	NCBI|beta-lactam|blaOXA|WP_002057397.1	OXA-51 family carbapenem-hydrolyzing class D beta-lactamase OXA-117 [Acinetobacter baumannii]	K18794 beta-lactamase class D OXA-51
 beta-lactam	blaOXA	WP_002121386.1	NCBI|beta-lactam|blaOXA|WP_002121386.1	OXA-213 family carbapenem-hydrolyzing class D beta-lactamase OXA-500 [Acinetobacter]	K19318 beta-lactamase class D OXA-213
@@ -4230,7 +4234,7 @@ beta-lactam	blaOXA	WP_063864184.1	NCBI|beta-lactam|blaOXA|WP_063864184.1	OXA-58 
 beta-lactam	blaOXA	WP_063864194.1	NCBI|beta-lactam|blaOXA|WP_063864194.1	OXA-364 family class D beta-lactamase OXA-513 [Achromobacter insuavis]	K22335 beta-lactamase class D OXA-114
 beta-lactam	blaOXA	WP_063864208.1	NCBI|beta-lactam|blaOXA|WP_063864208.1	OXA-51 family carbapenem-hydrolyzing class D beta-lactamase OXA-516 [Acinetobacter baumannii]	K18794 beta-lactamase class D OXA-51
 beta-lactam	blaOXA	WP_063864216.1	NCBI|beta-lactam|blaOXA|WP_063864216.1	OXA-493 family class D beta-lactamase OXA-518 [Campylobacter lari]	K22333 beta-lactamase class D OXA-493
-beta-lactam	blaOXA	WP_063864223.1	NCBI|beta-lactam|blaOXA|WP_063864223.1	OXA-2 family extended-spectrum class D beta-lactamase OXA-53 [Salmonella enterica]	K18791 beta-lactamase class D OXA-2
+beta-lactam	blaOXA	WP_063864223.1	NCBI|beta-lactam|blaOXA|WP_063864223.1	OXA-2 family extended-spectrum class D beta-lactamase OXA-53 [Gammaproteobacteria]	K18791 beta-lactamase class D OXA-2
 beta-lactam	blaOXA	WP_063864256.1	NCBI|beta-lactam|blaOXA|WP_063864256.1	carbapenem-hydrolyzing class D beta-lactamase OXA-55 [Shewanella algae]	K18976 beta-lactamase class D OXA-48
 beta-lactam	blaOXA	WP_063864264.1	NCBI|beta-lactam|blaOXA|WP_063864264.1	OXA-10 family extended-spectrum class D beta-lactamase OXA-56 [Pseudomonas aeruginosa]	K18792 beta-lactamase class D OXA-10
 beta-lactam	blaOXA	WP_063864500.1	NCBI|beta-lactam|blaOXA|WP_063864500.1	carbapenem-hydrolyzing class D beta-lactamase OXA-60 [Ralstonia]	K21277 beta-lactamase class D OXA-60
@@ -4342,7 +4346,7 @@ beta-lactam	blaOXA	WP_094776403.1	NCBI|beta-lactam|blaOXA|WP_094776403.1	OXA-50 
 beta-lactam	blaOXA	WP_094865115.1	NCBI|beta-lactam|blaOXA|WP_094865115.1	carbapenem-hydrolyzing class D beta-lactamase OXA-198 [Gammaproteobacteria]	K17838 beta-lactamase class D
 beta-lactam	blaOXA	WP_096735335.1	NCBI|beta-lactam|blaOXA|WP_096735335.1	OXA-274 family carbapenem-hydrolyzing class D beta-lactamase OXA-667 [Acinetobacter guillouiae]	K19322 beta-lactamase class D OXA-229
 beta-lactam	blaOXA	WP_096807440.1	NCBI|beta-lactam|blaOXA|WP_096807440.1	carbapenem-hydrolyzing class D beta-lactamase OXA-427 [Enterobacteriaceae]	K19213 beta-lactamase class D OXA-12
-beta-lactam	blaOXA	WP_099156044.1	NCBI|beta-lactam|blaOXA|WP_099156044.1	OXA-10 family class D beta-lactamase OXA-368 [Aeromonas sobria]	K18792 beta-lactamase class D OXA-10
+beta-lactam	blaOXA	WP_099156044.1	NCBI|beta-lactam|blaOXA|WP_099156044.1	OXA-10 family class D beta-lactamase OXA-368 [Aeromonas]	K18792 beta-lactamase class D OXA-10
 beta-lactam	blaOXA	WP_099156052.1	NCBI|beta-lactam|blaOXA|WP_099156052.1	OXA-48 family class D beta-lactamase OXA-567 [Klebsiella pneumoniae]	K18976 beta-lactamase class D OXA-48
 beta-lactam	blaOXA	WP_099337823.1	NCBI|beta-lactam|blaOXA|WP_099337823.1	class D beta-lactamase OXA-568 [Acinetobacter sp. LoGeW2-3]	K19319 beta-lactamase class D OXA-134
 beta-lactam	blaOXA	WP_100117392.1	NCBI|beta-lactam|blaOXA|WP_100117392.1	OXA-1 family class D beta-lactamase OXA-1391 [Enterobacteriaceae]	K18790 beta-lactamase class D OXA-1
@@ -6240,7 +6244,7 @@ beta-lactam	blaSHV	WP_023280043.1	NCBI|beta-lactam|blaSHV|WP_023280043.1	broad-s
 beta-lactam	blaSHV	WP_023282555.1	NCBI|beta-lactam|blaSHV|WP_023282555.1	broad-spectrum class A beta-lactamase SHV-27 [Klebsiella]	K18699 beta-lactamase class A SHV
 beta-lactam	blaSHV	WP_023316270.1	NCBI|beta-lactam|blaSHV|WP_023316270.1	broad-spectrum class A beta-lactamase SHV-75 [Klebsiella pneumoniae]	K18699 beta-lactamase class A SHV
 beta-lactam	blaSHV	WP_023316831.1	NCBI|beta-lactam|blaSHV|WP_023316831.1	broad-spectrum class A beta-lactamase SHV-80 [Klebsiella]	K18699 beta-lactamase class A SHV
-beta-lactam	blaSHV	WP_023325206.1	NCBI|beta-lactam|blaSHV|WP_023325206.1	broad-spectrum class A beta-lactamase SHV-33 [Klebsiella pneumoniae]	K18699 beta-lactamase class A SHV
+beta-lactam	blaSHV	WP_023325206.1	NCBI|beta-lactam|blaSHV|WP_023325206.1	broad-spectrum class A beta-lactamase SHV-33 [Bacteria]	K18699 beta-lactamase class A SHV
 beta-lactam	blaSHV	WP_023341517.1	NCBI|beta-lactam|blaSHV|WP_023341517.1	class A beta-lactamase SHV-211 [Klebsiella pneumoniae]	K18699 beta-lactamase class A SHV
 beta-lactam	blaSHV	WP_032488413.1	NCBI|beta-lactam|blaSHV|WP_032488413.1	extended-spectrum class A beta-lactamase SHV-2a [Gammaproteobacteria]	K18699 beta-lactamase class A SHV
 beta-lactam	blaSHV	WP_032488887.1	NCBI|beta-lactam|blaSHV|WP_032488887.1	extended-spectrum class A beta-lactamase SHV-9 [Klebsiella pneumoniae]	K18699 beta-lactamase class A SHV
@@ -6844,7 +6848,7 @@ beta-lactam	blaVIM	WP_148044476.1	NCBI|beta-lactam|blaVIM|WP_148044476.1	subclas
 beta-lactam	blaVIM	WP_155684882.1	NCBI|beta-lactam|blaVIM|WP_155684882.1	subclass B1 metallo-beta-lactamase VIM-80 [Pseudomonas aeruginosa]	K18781 metallo-beta-lactamase class B VIM
 beta-lactam	blaVIM	WP_164461303.1	NCBI|beta-lactam|blaVIM|WP_164461303.1	subclass B1 metallo-beta-lactamase VIM-70 [Pseudomonas aeruginosa]	K18781 metallo-beta-lactamase class B VIM
 beta-lactam	blaVIM	WP_179284394.1	NCBI|beta-lactam|blaVIM|WP_179284394.1	subclass B1 metallo-beta-lactamase VIM-71 [Vibrio]	K18781 metallo-beta-lactamase class B VIM
-beta-lactam	blaVIM	WP_188331881.1	NCBI|beta-lactam|blaVIM|WP_188331881.1	subclass B1 metallo-beta-lactamase VIM-72 [Pseudomonas aeruginosa]	K18781 metallo-beta-lactamase class B VIM
+beta-lactam	blaVIM	WP_188331881.1	NCBI|beta-lactam|blaVIM|WP_188331881.1	subclass B1 metallo-beta-lactamase VIM-72 [Pseudomonas]	K18781 metallo-beta-lactamase class B VIM
 beta-lactam	blaVIM	WP_188331882.1	NCBI|beta-lactam|blaVIM|WP_188331882.1	subclass B1 metallo-beta-lactamase VIM-73 [Pseudomonas aeruginosa]	K18781 metallo-beta-lactamase class B VIM
 beta-lactam	blaVIM	WP_213556171.1	NCBI|beta-lactam|blaVIM|WP_213556171.1	subclass B1 metallo-beta-lactamase VIM-75 [Proteus mirabilis]	K18781 metallo-beta-lactamase class B VIM
 beta-lactam	blaVIM	WP_213994613.1	NCBI|beta-lactam|blaVIM|WP_213994613.1	subclass B1 metallo-beta-lactamase VIM-74 [Pseudomonas aeruginosa]	K18781 metallo-beta-lactamase class B VIM
@@ -6895,8 +6899,8 @@ beta-lactam	cdiA	WP_420354209.1	NCBI|beta-lactam|cdiA|WP_420354209.1	class A bet
 beta-lactam	cepA	WP_005795628.1	NCBI|beta-lactam|cepA|WP_005795628.1	CepA family extended-spectrum class A beta-lactamase [Bacteroides]	K17836 beta-lactamase class A
 beta-lactam	cepA	WP_005816369.1	NCBI|beta-lactam|cepA|WP_005816369.1	CepA family extended-spectrum class A beta-lactamase [Bacteroides]	K17836 beta-lactamase class A
 beta-lactam	cepA	WP_008659027.1	NCBI|beta-lactam|cepA|WP_008659027.1	extended-spectrum class A beta-lactamase CepA-49 [Bacteroides]	K17836 beta-lactamase class A
-beta-lactam	cepA	WP_010992371.1	NCBI|beta-lactam|cepA|WP_010992371.1	CepA family extended-spectrum class A beta-lactamase [Bacteroides fragilis]	K17836 beta-lactamase class A
-beta-lactam	cepA	WP_032579291.1	NCBI|beta-lactam|cepA|WP_032579291.1	extended-spectrum class A beta-lactamase CepA-44 [Bacteroides fragilis]	K17836 beta-lactamase class A
+beta-lactam	cepA	WP_010992371.1	NCBI|beta-lactam|cepA|WP_010992371.1	CepA family extended-spectrum class A beta-lactamase [Bacteroides]	K17836 beta-lactamase class A
+beta-lactam	cepA	WP_032579291.1	NCBI|beta-lactam|cepA|WP_032579291.1	extended-spectrum class A beta-lactamase CepA-44 [Bacteroides]	K17836 beta-lactamase class A
 beta-lactam	cepA	WP_063865204.1	NCBI|beta-lactam|cepA|WP_063865204.1	extended-spectrum class A beta-lactamase CepA-29 [Bacteroides fragilis]	K17836 beta-lactamase class A
 beta-lactam	cepH	WP_063843234.1	NCBI|beta-lactam|cepH|WP_063843234.1	cephalosporin-hydrolyzing class C beta-lactamase CepH [Aeromonas hydrophila]	K19095 beta-lactamase class C CMY-1
 beta-lactam	cepS	WP_063843235.1	NCBI|beta-lactam|cepS|WP_063843235.1	cephalosporin-hydrolyzing class C beta-lactamase CepS [Aeromonas]	K19101 beta-lactamase class C FOX
@@ -7065,7 +7069,7 @@ colistin	lpxE	Q2K2U9	REF|colistin|lpxE|sp|Q2K2U9|LPXE_RHIEC	RecName: Full=Lipid 
 colistin	lpxE	Q9ZN40	REF|colistin|lpxE|sp|Q9ZN40|LPXE_HELPJ	RecName: Full=Lipid A 1-phosphatase	K12977 lipid A 1-phosphatase
 colistin	lpxF	AAO76961.1	REF|colistin|lpxF|AAO76961.1	lipid A 4'-phosphatase [Bacteroides]	K19302 undecaprenyl-diphosphatase
 colistin	lpxF	ABC96319.1	REF|colistin|lpxF|ABC96319.1	lipid A 4'-phosphatase LpxF [Francisella tularensis]	K12978 lipid A 4'-phosphatase
-colistin	lpxF	ABR40922.1	REF|colistin|lpxF|ABR40922.1	phosphatase PAP2 family protein [Phocaeicola]	K19302 undecaprenyl-diphosphatase
+colistin	lpxF	ABR40922.1	REF|colistin|lpxF|ABR40922.1	phosphatase PAP2 family protein [Bacteroidaceae]	K19302 undecaprenyl-diphosphatase
 colistin	lpxF	B2RI48	REF|colistin|lpxF|sp|B2RI48|LPXF_PORG3	RecName: Full=Lipid A 4'-phosphatase	K19302 undecaprenyl-diphosphatase
 colistin	lpxF	EDN86526.1	REF|colistin|lpxF|EDN86526.1	phosphatase PAP2 family protein [Parabacteroides]	K19302 undecaprenyl-diphosphatase
 colistin	lpxF	Q2KA78	REF|colistin|lpxF|sp|Q2KA78|LPXF_RHIEC	lipid A 4'-phosphatase [Rhizobium etli]	K12978 lipid A 4'-phosphatase
@@ -7685,7 +7689,7 @@ macrolide-lincosamide-streptogramin	mleOCA	YEL88030.1	REF|macrolide-lincosamide-
 macrolide-lincosamide-streptogramin	mleOCB	YEL88031.1	REF|macrolide-lincosamide-streptogramin|mleOCB|YEL88031.1	macrolide esterase OCB-1 [synthetic construct]	K18552 MFS transporter, DHA1 family, chloramphenicol/florfenicol resistance protein
 macrolide-lincosamide-streptogramin	mlePBA	WP_459076517.1	NCBI|macrolide|mlePBA|WP_459076517.1	PBA family alpha/beta fold macrolide esterase [Paenibacillus sp.]	K18552 MFS transporter, DHA1 family, chloramphenicol/florfenicol resistance protein
 macrolide-lincosamide-streptogramin	mlePBB	WP_163953822.1	NCBI|macrolide|mlePBB|WP_163953822.1	PBB family alpha/beta fold macrolide esterase [Paenibacillus sp. SYP-B3998]	K18552 MFS transporter, DHA1 family, chloramphenicol/florfenicol resistance protein
-macrolide-lincosamide-streptogramin	mph(A)	WP_000219391.1	NCBI|macrolide|mph(A)|WP_000219391.1	Mph(A) family macrolide 2'-phosphotransferase [Pseudomonadota]	K06979 macrolide phosphotransferase
+macrolide-lincosamide-streptogramin	mph(A)	WP_000219391.1	NCBI|macrolide|mph(A)|WP_000219391.1	Mph(A) family macrolide 2'-phosphotransferase [Bacteria]	K06979 macrolide phosphotransferase
 macrolide-lincosamide-streptogramin	mph(A)	WP_063853854.1	NCBI|macrolide|mph(A)|WP_063853854.1	Mph(A) family macrolide 2'-phosphotransferase [Escherichia coli]	K06979 macrolide phosphotransferase
 macrolide-lincosamide-streptogramin	mph(A)	WP_063853866.1	NCBI|macrolide|mph(A)|WP_063853866.1	Mph(A) family macrolide 2'-phosphotransferase [Shigella flexneri]	K06979 macrolide phosphotransferase
 macrolide-lincosamide-streptogramin	mph(B)	WP_000031017.1	NCBI|macrolide|mph(B)|WP_000031017.1	Mph(B) family macrolide 2'-phosphotransferase [Bacteria]	K06979 macrolide phosphotransferase
@@ -7698,7 +7702,7 @@ macrolide-lincosamide-streptogramin	mph(C)	WP_063854150.1	NCBI|macrolide|mph(C)|
 macrolide-lincosamide-streptogramin	mph(E)	WP_000155092.1	NCBI|macrolide|mph(E)|WP_000155092.1	Mph(E) family macrolide 2'-phosphotransferase [Bacteria]	K06979 macrolide phosphotransferase
 macrolide-lincosamide-streptogramin	mph(E)	WP_014325835.1	NCBI|macrolide|mph(E)|WP_014325835.1	Mph(E) family macrolide 2'-phosphotransferase [Pasteurellaceae]	K06979 macrolide phosphotransferase
 macrolide-lincosamide-streptogramin	mph(F)	WP_021263608.1	NCBI|macrolide|mph(F)|WP_021263608.1	Mph(F) family macrolide 2'-phosphotransferase [Pseudomonadota]	K06979 macrolide phosphotransferase
-macrolide-lincosamide-streptogramin	mph(G)	WP_014386803.1	NCBI|macrolide|mph(G)|WP_014386803.1	Mph(G) family macrolide 2'-phosphotransferase [Pseudomonadota]	K06979 macrolide phosphotransferase
+macrolide-lincosamide-streptogramin	mph(G)	WP_014386803.1	NCBI|macrolide|mph(G)|WP_014386803.1	Mph(G) family macrolide 2'-phosphotransferase [Pseudomonadati]	K06979 macrolide phosphotransferase
 macrolide-lincosamide-streptogramin	mph(H)	WP_015776248.1	NCBI|macrolide|mphH|WP_015776248.1	macrolide 2'-phosphotransferase MphH [Brachybacterium faecium]	K06979 macrolide phosphotransferase
 macrolide-lincosamide-streptogramin	mph(I)	APB03226.1	REF|macrolide-lincosamide-streptogramin|mph(I)|APB03226.1	macrolide 2'-phosphotransferase MphI [Paenibacillus sp. LC231]	K06979 macrolide phosphotransferase
 macrolide-lincosamide-streptogramin	mph(J)	WP_087349244.1	NCBI|macrolide|mphJ|WP_087349244.1	macrolide 2'-phosphotransferase MphJ [Brevibacillus brevis]	K06979 macrolide phosphotransferase
@@ -7709,7 +7713,7 @@ macrolide-lincosamide-streptogramin	mph(M)	WP_016078774.1	NCBI|macrolide|mphM|WP
 macrolide-lincosamide-streptogramin	mph(N)	WP_024127776.1	NCBI|macrolide|mphN|WP_024127776.1	macrolide 2'-phosphotransferase MphN [Exiguobacterium sp. S3-2]	K06979 macrolide phosphotransferase
 macrolide-lincosamide-streptogramin	mph(O)	WP_050815728.1	REF|macrolide-lincosamide-streptogramin|mph(O)|WP_050815728.1	macrolide 2'-phosphotransferase MphO [Brachybacterium paraconglomeratum]	K06979 macrolide phosphotransferase
 macrolide-lincosamide-streptogramin	mrmA	WP_002584956.1	NCBI|macrolide/streptogramin|mrmA|WP_002584956.1	macrolide resistance 23S RNA methyltransferase MrmA [Bacteria]	K06941 23S rRNA (adenine2503-C2)-methyltransferase
-macrolide-lincosamide-streptogramin	mrx(A)	WP_000004159.1	NCBI|macrolide|mrx(A)|WP_000004159.1	phosphorylated macrolide efflux MFS transporter Mrx(A) [Pseudomonadota]	K08217 MFS transporter, DHA3 family, macrolide efflux protein
+macrolide-lincosamide-streptogramin	mrx(A)	WP_000004159.1	NCBI|macrolide|mrx(A)|WP_000004159.1	phosphorylated macrolide efflux MFS transporter Mrx(A) [Bacteria]	K08217 MFS transporter, DHA3 family, macrolide efflux protein
 macrolide-lincosamide-streptogramin	mrx(F)	CAJ98571.1	REF|macrolide-lincosamide-streptogramin|mrx(F)|CAJ98571.1	macrolide resistance MFS transporter Mrx(F) [Pseudomonadota]	K08217 MFS transporter, DHA3 family, macrolide efflux protein
 macrolide-lincosamide-streptogramin	msr(A)	WP_000438874.1	NCBI|macrolide/streptogramin|msr(A)|WP_000438874.1	ABC-F type ribosomal protection protein Msr(A) [Bacteria]	K18231 macrolide transport system ATP-binding/permease protein
 macrolide-lincosamide-streptogramin	msr(A)	WP_002447408.1	NCBI|macrolide/streptogramin|msr(A)|WP_002447408.1	ABC-F type ribosomal protection protein Msr(A) [Bacillati]	K18231 macrolide transport system ATP-binding/permease protein
@@ -7869,7 +7873,7 @@ multidrug	arpB	AKA29830.1	REF|multidrug|arpB|AKA29830.1	efflux RND transporter p
 multidrug	axyE	EFV85475.1	REF|multidrug|axyE|EFV85475.1	efflux RND transporter periplasmic adaptor subunit [Achromobacter]	K18901 membrane fusion protein, multidrug efflux system
 multidrug	axyF	EFV85474.1	REF|multidrug|axyF|EFV85474.1	efflux RND transporter permease subunit [Achromobacter]	K18902 multidrug efflux pump
 multidrug	axyN	EFV85473.1	REF|multidrug|axyN|EFV85473.1	efflux transporter outer membrane subunit [Achromobacter]	K18903 outer membrane protein, multidrug efflux system
-multidrug	axyS	WZB50944.1	REF|multidrug|axyS|WZB50944.1	AxyS [Achromobacter xylosoxidans]	K18295 membrane fusion protein, multidrug efflux system
+multidrug	axyS	WZB50944.1	REF|multidrug|axyS|WZB50944.1	efflux RND transporter periplasmic adaptor subunit [Achromobacter xylosoxidans]	K18295 membrane fusion protein, multidrug efflux system
 multidrug	axyU	WZB50945.1	REF|multidrug|axyU|WZB50945.1	multidrug efflux RND transporter permease subunit [Achromobacter xylosoxidans]	K18296 multidrug efflux pump
 multidrug	axyV	WZB50946.1	REF|multidrug|axyV|WZB50946.1	AxyV [Achromobacter xylosoxidans]	K08721 outer membrane protein, multidrug efflux system
 multidrug	bcr	P28246	REF|multidrug|bcr|sp|P28246|BCR_ECOLI	multidrug efflux MFS transporter Bcr [Pseudomonadati]	K07552 MFS transporter, DHA1 family, multidrug resistance protein
@@ -7966,7 +7970,7 @@ multidrug	emrE	WP_001070439.1	REF|multidrug|emrE|WP_001070439.1	multidrug efflux
 multidrug	emrK	WP_000435167.1	REF|multidrug|emrK|WP_000435167.1	multidrug efflux MFS transporter periplasmic adaptor subunit EmrK [Pseudomonadati]	K07797 multidrug resistance protein K
 multidrug	emrY	WP_001018714.1	REF|multidrug|emrY|WP_001018714.1	multidrug efflux MFS transporter permease subunit EmrY [Enterobacteriaceae]	K07786 MFS transporter, DHA2 family, multidrug resistance protein
 multidrug	fepA	CAD00165.1	REF|multidrug|fepA|CAD00165.1	multidrug efflux MATE transporter FepA [Listeria monocytogenes]	K26937 MATE family, multidrug efflux pump
-multidrug	foeA	AAV60449.1	REF|multidrug|foeA|AAV60449.1	ABC transporter ATP-binding protein [Streptococcus thermophilus]	K18887 ATP-binding cassette, subfamily B, multidrug efflux pump
+multidrug	foeA	AAV60449.1	REF|multidrug|foeA|AAV60449.1	ABC transporter ATP-binding protein [Streptococcus]	K18887 ATP-binding cassette, subfamily B, multidrug efflux pump
 multidrug	foeB	AAV60450.1	REF|multidrug|foeB|AAV60450.1	lipid/multidrug/protein-type ABC exporter, ATP binding/membrane-spanning protein [Streptococcus thermophilus LMG 18311]	K18888 ATP-binding cassette, subfamily B, multidrug efflux pump
 multidrug	fsr	CAC45433.1	REF|multidrug|fsr|CAC45433.1	MFS transporter [Ensifer meliloti]	K08223 MFS transporter, FSR family, fosmidomycin resistance protein
 multidrug	fsr	P52067	REF|multidrug|fsr|sp|P52067|FSR_ECOLI	fosmidomycin MFS transporter [Gammaproteobacteria]	K08223 MFS transporter, FSR family, fosmidomycin resistance protein
@@ -8404,7 +8408,7 @@ phenicol	catA	WP_004920769.1	NCBI|phenicol|catA3|WP_004920769.1	type A-3 chloram
 phenicol	catA	WP_005826111.1	NCBI|phenicol|catA3|WP_005826111.1	type A-3 chloramphenicol O-acetyltransferase CatIII [Gammaproteobacteria]	K19271 chloramphenicol O-acetyltransferase type A
 phenicol	catA	WP_006286297.1	NCBI|phenicol|catA1|WP_006286297.1	type A-1 chloramphenicol O-acetyltransferase [Bacteria]	K19271 chloramphenicol O-acetyltransferase type A
 phenicol	catA	WP_010891112.1	NCBI|phenicol|catA7|WP_010891112.1	type A-7 chloramphenicol O-acetyltransferase [Staphylococcus]	K19271 chloramphenicol O-acetyltransferase type A
-phenicol	catA	WP_011152976.1	NCBI|phenicol|catA1|WP_011152976.1	type A-1 chloramphenicol O-acetyltransferase [Gammaproteobacteria]	K19271 chloramphenicol O-acetyltransferase type A
+phenicol	catA	WP_011152976.1	NCBI|phenicol|catA1|WP_011152976.1	type A-1 chloramphenicol O-acetyltransferase [Bacteria]	K19271 chloramphenicol O-acetyltransferase type A
 phenicol	catA	WP_011751353.1	NCBI|phenicol|catA2|WP_011751353.1	type A-2 chloramphenicol O-acetyltransferase CatII [Gammaproteobacteria]	K19271 chloramphenicol O-acetyltransferase type A
 phenicol	catA	WP_012406403.1	NCBI|phenicol|catA|WP_012406403.1	type A-9 chloramphenicol O-acetyltransferase [Mammaliicoccus sciuri]	K19271 chloramphenicol O-acetyltransferase type A
 phenicol	catA	WP_012477888.1	NCBI|phenicol|catA2|WP_012477888.1	type A-2 chloramphenicol O-acetyltransferase CatII [Pseudomonadota]	K19271 chloramphenicol O-acetyltransferase type A
@@ -8579,7 +8583,7 @@ quinolone	qnrA	WP_231869642.1	NCBI|quinolone|qnrA|WP_231869642.1	quinolone resis
 quinolone	qnrAS	WP_012550237.1	NCBI|quinolone|qnrAS|WP_012550237.1	QnrAS family quinolone resistance pentapeptide repeat protein [Aliivibrio]	K18555 fluoroquinolone resistance protein
 quinolone	qnrB	WP_001749994.1	NCBI|quinolone|qnrB|WP_001749994.1	quinolone resistance pentapeptide repeat protein QnrB6 [Gammaproteobacteria]	K18555 fluoroquinolone resistance protein
 quinolone	qnrB	WP_003020537.1	NCBI|quinolone|qnrB|WP_003020537.1	quinolone resistance pentapeptide repeat protein QnrB38 [Enterobacterales]	K18555 fluoroquinolone resistance protein
-quinolone	qnrB	WP_004201260.1	NCBI|quinolone|qnrB|WP_004201260.1	quinolone resistance pentapeptide repeat protein QnrB9 [Enterobacterales]	K18555 fluoroquinolone resistance protein
+quinolone	qnrB	WP_004201260.1	NCBI|quinolone|qnrB|WP_004201260.1	quinolone resistance pentapeptide repeat protein QnrB9 [Gammaproteobacteria]	K18555 fluoroquinolone resistance protein
 quinolone	qnrB	WP_006684339.1	NCBI|quinolone|qnrB|WP_006684339.1	quinolone resistance pentapeptide repeat protein QnrB39 [Citrobacter youngae]	K18555 fluoroquinolone resistance protein
 quinolone	qnrB	WP_012695489.1	NCBI|quinolone|qnrB|WP_012695489.1	quinolone resistance pentapeptide repeat protein QnrB2 [Gammaproteobacteria]	K18555 fluoroquinolone resistance protein
 quinolone	qnrB	WP_012954666.1	NCBI|quinolone|qnrB|WP_012954666.1	quinolone resistance pentapeptide repeat protein QnrB19 [Bacteria]	K18555 fluoroquinolone resistance protein
@@ -8679,7 +8683,7 @@ quinolone	qnrE	WP_078207746.1	NCBI|quinolone|qnrE|WP_078207746.1	quinolone resis
 quinolone	qnrE	WP_367187982.1	NCBI|quinolone|qnrE|WP_367187982.1	quinolone resistance pentapeptide repeat protein QnrE5 [Enterobacter mori]	K18555 fluoroquinolone resistance protein
 quinolone	qnrE	WP_367187983.1	NCBI|quinolone|qnrE|WP_367187983.1	quinolone resistance pentapeptide repeat protein QnrE6 [Enterobacter asburiae]	K18555 fluoroquinolone resistance protein
 quinolone	qnrS	WP_001516695.1	NCBI|quinolone|qnrS|WP_001516695.1	quinolone resistance pentapeptide repeat protein QnrS1 [Bacteria]	K18555 fluoroquinolone resistance protein
-quinolone	qnrS	WP_012537714.1	NCBI|quinolone|qnrS|WP_012537714.1	quinolone resistance pentapeptide repeat protein QnrS2 [Gammaproteobacteria]	K18555 fluoroquinolone resistance protein
+quinolone	qnrS	WP_012537714.1	NCBI|quinolone|qnrS|WP_012537714.1	quinolone resistance pentapeptide repeat protein QnrS2 [Pseudomonadota]	K18555 fluoroquinolone resistance protein
 quinolone	qnrS	WP_014343560.1	NCBI|quinolone|qnrS|WP_014343560.1	quinolone resistance pentapeptide repeat protein QnrS6 [Aeromonas hydrophila]	K18555 fluoroquinolone resistance protein
 quinolone	qnrS	WP_015058260.1	NCBI|quinolone|qnrS|WP_015058260.1	quinolone resistance pentapeptide repeat protein QnrS11 [Enterobacteriaceae]	K18555 fluoroquinolone resistance protein
 quinolone	qnrS	WP_032495094.1	NCBI|quinolone|qnrS|WP_032495094.1	quinolone resistance pentapeptide repeat protein QnrS5 [Aeromonas sobria]	K18555 fluoroquinolone resistance protein
@@ -8777,7 +8781,7 @@ sulfonamide	sul2	WP_032490786.1	NCBI|sulfonamide|sul2|WP_032490786.1	sulfonamide
 sulfonamide	sul2	WP_063855540.1	NCBI|sulfonamide|sul2|WP_063855540.1	sulfonamide-resistant dihydropteroate synthase Sul2 [Aliivibrio salmonicida]	K18824 dihydropteroate synthase type 2
 sulfonamide	sul2	WP_063855557.1	NCBI|sulfonamide|sul2|WP_063855557.1	sulfonamide-resistant dihydropteroate synthase Sul2 [Salmonella enterica]	K18824 dihydropteroate synthase type 2
 sulfonamide	sul2	WP_063855569.1	NCBI|sulfonamide|sul2|WP_063855569.1	sulfonamide-resistant dihydropteroate synthase Sul2 [Salmonella enterica]	K18824 dihydropteroate synthase type 2
-sulfonamide	sul3	WP_000034420.1	NCBI|sulfonamide|sul3|WP_000034420.1	sulfonamide-resistant dihydropteroate synthase Sul3 [Gammaproteobacteria]	K18824 dihydropteroate synthase type 2
+sulfonamide	sul3	WP_000034420.1	NCBI|sulfonamide|sul3|WP_000034420.1	sulfonamide-resistant dihydropteroate synthase Sul3 [Bacteria]	K18824 dihydropteroate synthase type 2
 sulfonamide	sul4	WP_102607457.1	NCBI|sulfonamide|sul4|WP_102607457.1	sulfonamide-resistant dihydropteroate synthase Sul4 [Yanghanlia caeni]	K00796 dihydropteroate synthase
 sulfonamide	sulR	WP_036299413.1	NCBI|sulfonamide|sulR|WP_036299413.1	flavin reductase SulR [Micrococcales]	K16048 3-hydroxy-9,10-secoandrosta-1,3,5(10)-triene-9,17-dione monooxygenase reductase component
 sulfonamide	sulX	WP_103663397.1	NCBI|sulfonamide|sulX|WP_103663397.1	sulfonamide monooxygenase SulX [Microbacterium sp. CJ77]	K16047 3-hydroxy-9,10-secoandrosta-1,3,5(10)-triene-9,17-dione monooxygenase
@@ -8858,7 +8862,7 @@ tetracycline	tet(B)	WP_063856067.1	NCBI|tetracycline|tet(B)|WP_063856067.1	tetra
 tetracycline	tet(B)	WP_063856068.1	NCBI|tetracycline|tet(B)|WP_063856068.1	tetracycline efflux MFS transporter Tet(B) [Gram-negative bacterium TC71]	K08151 MFS transporter, DHA1 family, tetracycline resistance protein
 tetracycline	tet(B)	WP_063856070.1	NCBI|tetracycline|tet(B)|WP_063856070.1	tetracycline efflux MFS transporter Tet(B) [Escherichia coli]	K08151 MFS transporter, DHA1 family, tetracycline resistance protein
 tetracycline	tet(B)	WP_063964002.1	NCBI|tetracycline|tet(B)|WP_063964002.1	tetracycline efflux MFS transporter Tet(B) [Glaesserella parasuis]	K08151 MFS transporter, DHA1 family, tetracycline resistance protein
-tetracycline	tet(C)	WP_000841446.1	NCBI|tetracycline|tet(C)|WP_000841446.1	tetracycline efflux MFS transporter Tet(C) [Pseudomonadati]	K08151 MFS transporter, DHA1 family, tetracycline resistance protein
+tetracycline	tet(C)	WP_000841446.1	NCBI|tetracycline|tet(C)|WP_000841446.1	tetracycline efflux MFS transporter Tet(C) [Bacteria]	K08151 MFS transporter, DHA1 family, tetracycline resistance protein
 tetracycline	tet(C)	WP_000841448.1	NCBI|tetracycline|tet(C)|WP_000841448.1	tetracycline efflux MFS transporter Tet(C) [Gammaproteobacteria]	K08151 MFS transporter, DHA1 family, tetracycline resistance protein
 tetracycline	tet(C)	WP_001297013.1	NCBI|tetracycline|tet(C)|WP_001297013.1	tetracycline efflux MFS transporter Tet(C) [Bacteria]	K08151 MFS transporter, DHA1 family, tetracycline resistance protein
 tetracycline	tet(C)	WP_010891057.1	NCBI|tetracycline|tet(C)|WP_010891057.1	tetracycline efflux MFS transporter Tet(C) [Gammaproteobacteria]	K08151 MFS transporter, DHA1 family, tetracycline resistance protein
@@ -9001,7 +9005,7 @@ tetracycline	tet(X)	WP_094309310.1	NCBI|tetracycline|tet(X4)|WP_094309310.1	tetr
 tetracycline	tet(X)	WP_150378267.1	NCBI|tetracycline|tet(X5)|WP_150378267.1	tetracycline-inactivating monooxygenase Tet(X5) [Acinetobacter]	K18221 tetracycline 11a-monooxygenase, tetracycline resistance protein
 tetracycline	tet(X)	WP_204376222.1	NCBI|tetracycline|tet(X1)|WP_204376222.1	tetracycline-inactivating monooxygenase Tet(X1) [Bacteroides thetaiotaomicron]	K18221 tetracycline 11a-monooxygenase, tetracycline resistance protein
 tetracycline	tet(Y)	WP_011931119.1	NCBI|tetracycline|tet(Y)|WP_011931119.1	tetracycline efflux MFS transporter Tet(Y) [Gammaproteobacteria]	K08151 MFS transporter, DHA1 family, tetracycline resistance protein
-tetracycline	tet(Y)	WP_063856459.1	NCBI|tetracycline|tet(Y)|WP_063856459.1	tetracycline efflux MFS transporter Tet(Y) [Photobacterium sp. TC32]	K08151 MFS transporter, DHA1 family, tetracycline resistance protein
+tetracycline	tet(Y)	WP_063856459.1	NCBI|tetracycline|tet(Y)|WP_063856459.1	tetracycline efflux MFS transporter Tet(Y) [Gammaproteobacteria]	K08151 MFS transporter, DHA1 family, tetracycline resistance protein
 tetracycline	tet(Z)	WP_064190967.1	NCBI|tetracycline|tet(Z)|WP_064190967.1	tetracycline efflux MFS transporter Tet(Z) [Corynebacterium glutamicum]	K08151 MFS transporter, DHA1 family, tetracycline resistance protein
 tetracycline	tet*	WP_004919959.1	REF|tetracycline|tet*|WP_004919959.1	TCR/Tet family MFS transporter [Riemerella anatipestifer]	K08151 MFS transporter, DHA1 family, tetracycline resistance protein
 tetracycline	tetA	WP_011116969.1	NCBI|tetracycline|tetA|WP_011116969.1	tetracycline efflux ABC transporter TetAB subunit A [Corynebacterium striatum]	K02021 putative ABC transport system ATP-binding protein
@@ -9061,7 +9065,7 @@ trimethoprim	dfrA	WP_038694170.1	NCBI|trimethoprim|dfrA49|WP_038694170.1	trimeth
 trimethoprim	dfrA	WP_040203768.1	NCBI|trimethoprim|dfrA50|WP_040203768.1	trimethoprim-resistant dihydrofolate reductase DfrA50 [Enterobacteriaceae]	K00287 dihydrofolate reductase
 trimethoprim	dfrA	WP_045475347.1	NCBI|trimethoprim|dfrA42|WP_045475347.1	trimethoprim-resistant dihydrofolate reductase DfrA42 [Gammaproteobacteria]	K00287 dihydrofolate reductase
 trimethoprim	dfrA	WP_045899678.1	NCBI|trimethoprim|dfrA29|WP_045899678.1	trimethoprim-resistant dihydrofolate reductase DfrA29 [Enterobacteriaceae]	K18589 dihydrofolate reductase (trimethoprim resistance protein)
-trimethoprim	dfrA	WP_049581834.1	NCBI|trimethoprim|dfrA45|WP_049581834.1	trimethoprim-resistant dihydrofolate reductase DfrA45 [Gammaproteobacteria]	K00287 dihydrofolate reductase
+trimethoprim	dfrA	WP_049581834.1	NCBI|trimethoprim|dfrA45|WP_049581834.1	trimethoprim-resistant dihydrofolate reductase DfrA45 [Pseudomonadati]	K00287 dihydrofolate reductase
 trimethoprim	dfrA	WP_058652112.1	NCBI|trimethoprim|dfrA34|WP_058652112.1	trimethoprim-resistant dihydrofolate reductase DfrA34 [Gammaproteobacteria]	K00287 dihydrofolate reductase
 trimethoprim	dfrA	WP_063844288.1	NCBI|trimethoprim|dfrA|WP_063844288.1	trimethoprim-resistant repeat-containing dihydrofolate reductase DfrA1 [Campylobacter jejuni]	K18589 dihydrofolate reductase (trimethoprim resistance protein)
 trimethoprim	dfrA	WP_063844289.1	NCBI|trimethoprim|dfrA1|WP_063844289.1	trimethoprim-resistant dihydrofolate reductase DfrA1 [Escherichia coli]	K18589 dihydrofolate reductase (trimethoprim resistance protein)

@@ -31,10 +31,8 @@ aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NF012165.0	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NF033075.0	aacA
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NF033076.0	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NF043067.1	aac(6')
-aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052175.1	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052178.1	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052187.1	aac(6')
-aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052189.1	aacA
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052190.1	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052191.1	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052192.1	aac(6')
@@ -44,7 +42,6 @@ aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052195.1	aac(6'
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052196.1	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052204.1	aacA
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052209.1	aac(6')
-aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052254.1	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052263.1	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052284.1	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052292.1	aac(6')
@@ -63,7 +60,6 @@ aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052449.1	aac(6'
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052450.1	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052451.1	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052466.1	aac(6')
-aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052467.1	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052468.1	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052471.1	aac(6')
 aminoglycoside	aac(6')*	aminoglycoside 6'-N-acetyltransferase	NG_052472.1	aac(6')
